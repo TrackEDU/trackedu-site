@@ -1,0 +1,2573 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071c33">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="TrackEDU Ltd">
+  <title>House Points, Behaviour &amp; Incident Tracking for Schools | TrackEDU</title>
+  <meta name="description" content="TrackEDU helps schools manage House Points, track behaviour and record student incidents. Reward students and manage school activities in one place. Try 30 days free.">
+  <link rel="canonical" href="https://www.trackedu.net/school-software.html">
+  <link rel="icon" type="image/png" href="https://trackedu.github.io/common-assets/trackedulogono.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TrackEDU">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://www.trackedu.net/school-software.html">
+  <meta property="og:title" content="House Points, Behaviour &amp; Incident Tracking for Schools | TrackEDU">
+  <meta property="og:description" content="Manage school House Points, record student incidents and track support in one platform. Try TrackEDU free for 30 days.">
+  <meta property="og:image" content="https://housepoint.trackedu.net/board.png">
+  <meta property="og:image:alt" content="TrackEDU school platform for House Points and student incident recording">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="House Points, Behaviour &amp; Incident Tracking for Schools | TrackEDU">
+  <meta name="twitter:description" content="House Points, incident recording and student support in one school platform. Start a free 30-day TrackEDU trial.">
+  <meta name="twitter:image" content="https://housepoint.trackedu.net/board.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://trackedu-housepoints.web.app" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "@id":"https://www.trackedu.net/#organization",
+        "name":"TrackEDU Ltd",
+        "url":"https://www.trackedu.net/",
+        "logo":"https://trackedu.github.io/common-assets/trackedulogono.png",
+        "description":"TrackEDU develops productivity and education software, including @Note, Houses and Daily Teacher Tools.",
+        "sameAs":["https://www.linkedin.com/company/trackedu/"]
+      },
+      {
+        "@type":"WebSite",
+        "@id":"https://www.trackedu.net/#website",
+        "name":"TrackEDU",
+        "url":"https://www.trackedu.net/",
+        "publisher":{"@id":"https://www.trackedu.net/#organization"}
+      },
+      {
+        "@type":"WebPage",
+        "@id":"https://www.trackedu.net/school-software.html#webpage",
+        "name":"House Points, Behaviour & Incident Tracking for Schools | TrackEDU",
+        "url":"https://www.trackedu.net/school-software.html",
+        "description":"TrackEDU helps schools record student incidents, review follow-up and manage House Points, recognition, rewards and classroom tools in one platform.",
+        "inLanguage":"en-GB",
+        "isPartOf":{"@id":"https://www.trackedu.net/#website"},
+        "about":{"@id":"https://www.trackedu.net/#school-suite"},
+        "publisher":{"@id":"https://www.trackedu.net/#organization"}
+      },
+      {
+        "@type":"SoftwareApplication",
+        "@id":"https://www.trackedu.net/#school-suite",
+        "name":"TrackEDU School Suite",
+        "applicationCategory":"EducationalApplication",
+        "operatingSystem":"Web",
+        "url":"https://www.trackedu.net/school-software.html",
+        "description":"School software for recording student incidents and follow-up, managing House Points, recognising students, tracking rewards and using classroom tools.",
+        "publisher":{"@id":"https://www.trackedu.net/#organization"}
+      },
+      {
+        "@type":"ItemList",
+        "@id":"https://www.trackedu.net/#other-products",
+        "name":"TrackEDU school tools",
+        "numberOfItems":2,
+        "itemListElement":[
+          {"@type":"ListItem","position":1,"name":"Incidents & Support","url":"https://www.trackedu.net/behavior.html"},
+          {"@type":"ListItem","position":2,"name":"TrackEDU School Suite","url":"https://www.trackedu.net/school-software.html#house-points"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root{
+      color-scheme:light;
+      --navy:#071c33;--navy-soft:#102d4b;--ink:#17324a;--muted:#597187;
+      --blue:#2d9ee9;--blue-soft:#ecf7ff;--lime:#a9dd6e;--green:#77b632;
+      --green-dark:#588b1f;--line:#dce7ef;--wash:#f7fbfd;--white:#fff;
+      --shadow:0 18px 46px rgba(9,32,55,.08);--shadow-strong:0 26px 70px rgba(7,28,51,.17);
+      --radius:22px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;color:var(--ink);background:#fff;font-family:Outfit,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;cursor:pointer}
+    img{max-width:100%;display:block}
+    svg{display:block}
+    .icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+    :focus-visible{outline:3px solid #389eec;outline-offset:4px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 19px;border-radius:14px;border:1px solid transparent;font-size:14px;font-weight:800;line-height:1.25;transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease;white-space:nowrap}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-green{color:#09200c;background:linear-gradient(180deg,#afe16d,#85c341);box-shadow:0 11px 25px rgba(104,166,47,.20)}
+    .btn-green:hover{background:linear-gradient(180deg,#b9e77d,#8acb48)}
+    .btn-dark{color:#fff;background:var(--navy)}
+    .btn-dark:hover{background:#163d62}
+    .btn-white{color:#fff;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.34)}
+    .btn-white:hover{background:rgba(255,255,255,.14)}
+    .btn-outline{color:var(--navy);background:#fff;border-color:#cbdce8}
+    .btn-outline:hover{border-color:#8aabc2;box-shadow:0 9px 25px rgba(7,28,51,.06)}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;font-size:11px;letter-spacing:.105em;text-transform:uppercase;font-weight:800;color:#3971a3}
+    .eyebrow .icon{width:16px;height:16px;color:#74b72e}
+    .section{padding:92px 0}
+    .heading{font-family:Fredoka,Outfit,sans-serif;letter-spacing:-.028em;line-height:1.08;font-weight:600;color:var(--navy)}
+    .section-heading{font-size:clamp(32px,4vw,49px);margin:16px 0 0;max-width:770px}
+    .section-lead{margin:15px 0 0;color:var(--muted);font-size:17px;line-height:1.65;max-width:650px}
+    /* Header */
+    .site-header{position:sticky;top:0;z-index:150;background:rgba(255,255,255,.95);border-bottom:1px solid #e6edf3;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+    body.mobile-menu-open{overflow:hidden}
+    @media(max-width:900px){
+      .site-header:has(.mobile-nav.open){
+        position:fixed;
+        left:0;
+        right:0;
+        width:100%;
+      }
+    }
+    .header-inner{display:flex;align-items:center;min-height:76px;gap:26px}
+    .brand{display:inline-flex;align-items:center;gap:10px;font-family:Fredoka,Outfit,sans-serif;color:var(--navy);font-size:27px;font-weight:700;letter-spacing:-.035em;white-space:nowrap}
+    .brand img{width:37px;height:37px;object-fit:contain}
+    .brand span span{color:#7db83d}
+    .nav-links{display:flex;gap:25px;align-items:center;margin-left:auto}
+
+/* Header Watch Demo button */
+.header-watch-demo{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  border:0;
+  background:transparent;
+  color:#123650;
+  font-family:inherit;
+  font-size:13px;
+  font-weight:800;
+  white-space:nowrap;
+  cursor:pointer;
+  padding:8px;
+}
+
+.header-watch-demo:hover{
+  color:#5d9d24;
+}
+
+.header-watch-demo span{
+  font-size:11px;
+}
+    .nav-links a{font-size:13px;color:#4e667b;font-weight:750;transition:color .15s,background .15s}
+    .nav-links a:hover{color:#1168ab}
+
+    .nav-links .nav-incidents{color:#1769aa}
+    .nav-links .nav-incidents:hover{color:#0b477b}
+
+    .nav-links .nav-housepoints{color:#438522}
+    .nav-links .nav-housepoints:hover{color:#2d6415}
+
+    .nav-links .nav-trial{
+      color:#a75b0b;
+      background:#fff3e0;
+      padding:10px 14px;
+      border-radius:10px;
+      white-space:nowrap;
+    }
+    .nav-links .nav-trial:hover{
+      color:#814306;
+      background:#ffe7bf;
+    }
+    .header-actions{display:flex;gap:10px;align-items:center}
+    .header-actions .btn{min-height:44px;padding:10px 15px;font-size:12px;border-radius:11px}
+    .header-actions .btn-create-school{
+      color:#1f2937;
+      background:#f59e0b;
+      border-color:#f59e0b;
+      box-shadow:0 6px 18px rgba(245,158,11,.22);
+    }
+    .header-actions .btn-create-school:hover{
+      color:#1f2937;
+      background:#d97706;
+      border-color:#d97706;
+      box-shadow:0 8px 22px rgba(217,119,6,.28);
+    }
+    .menu-btn{display:none;margin-left:auto;align-items:center;justify-content:center;width:45px;height:45px;background:#f3f8fc;border:1px solid var(--line);border-radius:12px;color:var(--navy)}
+    .mobile-nav{display:none}
+    /* Hero */
+    .hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#f5fff1 0%,#eff9f6 48%,#e9f4ff 100%);color:var(--navy)}
+    .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 94% 4%,rgba(107,188,227,.20),transparent 38%),radial-gradient(circle at 5% 90%,rgba(133,195,65,.16),transparent 43%)}
+    .hero .wrap{position:relative}
+    .hero-grid{min-height:0;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(22px,2.5vw,36px) 0}
+    .hero-copy{position:relative;z-index:1}
+    .hero-kicker{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:850;color:#4c7e29;letter-spacing:.11em;text-transform:uppercase}
+    .hero-kicker .dot{width:9px;height:9px;border-radius:50%;background:#a6df69;box-shadow:0 0 0 5px rgba(166,223,105,.12)}
+    .hero h1{font-family:Fredoka,Outfit,sans-serif;font-weight:600;font-size:clamp(48px,5.1vw,72px);line-height:1.025;letter-spacing:-.04em;margin:14px 0 0;max-width:730px;color:#102d2a}
+    .hero h1 em{font-style:normal;color:#5d9d24}
+    .hero-copy>p{font-size:17px;color:#466275;line-height:1.58;max-width:550px;margin:13px 0 0}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}
+    .hero-badges{display:flex;gap:9px 14px;align-items:center;flex-wrap:wrap;margin-top:12px}
+    .hero-badges span{display:inline-flex;gap:7px;align-items:center;color:#355a4f;font-size:12.5px;font-weight:700}
+    .hero-badges .icon{width:15px;height:15px;color:#5caa2d}
+    /* Homepage hero artwork */
+    .hero .btn-white{background:#123650;color:#fff;border-color:#123650;box-shadow:0 8px 24px rgba(9,42,57,.16)}
+    .hero .btn-white:hover{background:#1d4b6c;border-color:#1d4b6c}
+
+    .hero-artwork{
+      position:relative;
+      min-width:0;
+    }
+
+    .hero-artwork-frame{
+      position:relative;
+      width:100%;
+      aspect-ratio:1;
+      overflow:hidden;
+      border-radius:25px;
+      background:#e7f5e8;
+      box-shadow:0 16px 40px rgba(30,98,85,.09);
+    }
+
+    .hero-artwork-frame img{
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      object-position:center;
+    }
+    /* Illustrative (not falsely represented as a screenshot) product UI */
+    .hero-visual{position:relative;min-width:0}
+    .app-display{position:relative;background:#f8fbfe;border:1px solid rgba(255,255,255,.46);border-radius:24px;overflow:hidden;box-shadow:0 34px 90px rgba(0,0,0,.33);transform:perspective(1300px) rotateY(-5deg) rotateX(1deg)}
+    .app-top{display:flex;gap:8px;align-items:center;height:43px;padding:0 16px;background:#edf4f9;border-bottom:1px solid #dce8f1}
+    .app-dots{display:flex;gap:5px}
+    .app-dots i{width:7px;height:7px;background:#c3d2dc;border-radius:50%}
+    .app-dots i:first-child{background:#e0a9a2}
+    .app-dots i:nth-child(2){background:#f0d28a}
+    .app-dots i:nth-child(3){background:#a9cf9a}
+    .app-top span{font-size:10px;font-weight:700;color:#7e94a7;margin-left:auto}
+    .app-body{display:grid;grid-template-columns:88px minmax(0,1fr);min-height:365px}
+    .app-side{background:#fff;border-right:1px solid #e4edf4;padding:16px 10px;display:flex;flex-direction:column;gap:10px}
+    .app-side-logo{display:grid;place-items:center;width:32px;height:32px;margin:0 auto 14px;background:#eaf7df;color:#57962a;border-radius:10px}
+    .app-side-item{width:100%;height:29px;display:grid;place-items:center;color:#9ab0c0;border-radius:8px}
+    .app-side-item.active{background:#e9f5ff;color:#2183ce}
+    .app-side-item .icon{width:15px;height:15px}
+    .app-main{padding:23px 23px 19px;min-width:0}
+    .app-main-head{display:flex;justify-content:space-between;gap:10px;align-items:start}
+    .app-overline{font-size:9px;color:#718aa0;text-transform:uppercase;letter-spacing:.11em;font-weight:850}
+    .app-main h2{font-family:Outfit,sans-serif;font-size:21px;font-weight:850;color:#173452;letter-spacing:-.035em;margin:5px 0 0}
+    .app-chip{font-size:9px;background:#e8f6e0;color:#4d8729;font-weight:850;border-radius:999px;padding:7px 9px;white-space:nowrap}
+    .app-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:17px}
+    .app-stat{min-width:0;border:1px solid #e3edf3;background:#fff;border-radius:12px;padding:13px 11px}
+    .app-stat small{display:block;color:#70889b;font-size:9px;font-weight:700;line-height:1.3}
+    .app-stat strong{display:block;color:#173a5d;font-size:21px;letter-spacing:-.05em;margin-top:6px}
+    .app-stat:nth-child(2) strong{color:#5c9d2c}
+    .app-stat:nth-child(3) strong{color:#338bd0}
+    .app-lower{display:grid;grid-template-columns:1.15fr .85fr;gap:10px;margin-top:11px}
+    .app-pane{background:#fff;border:1px solid #e3edf3;border-radius:13px;padding:14px 13px}
+    .app-pane h3{margin:0 0 13px;color:#173a5d;font-size:11px;font-weight:850}
+    .house-row{display:grid;grid-template-columns:8px minmax(0,1fr) auto;align-items:center;gap:8px;margin-top:12px;color:#3d5770;font-size:10px;font-weight:700}
+    .house-row:first-of-type{margin-top:0}
+    .house-dot{width:8px;height:8px;border-radius:3px;background:var(--house)}
+    .house-row strong{font-size:10px;color:#254969}
+    .house-track{height:5px;background:#edf2f7;border-radius:999px;margin:6px 0 0 16px;overflow:hidden}
+    .house-track i{display:block;height:100%;width:var(--bar);background:var(--house);border-radius:999px}
+    .activity-item{display:flex;gap:8px;align-items:center;font-size:10px;color:#49657f;padding:10px 0;border-bottom:1px solid #edf2f6;font-weight:650}
+    .activity-item:last-child{border:0}
+    .activity-icon{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:#ebf7e8;color:#67a634;flex:none}
+    .activity-icon .icon{width:13px;height:13px}
+    .activity-icon.blue{background:#eaf6ff;color:#238bd3}
+    .activity-icon.gold{background:#fff6dd;color:#c59617}
+    .ui-note{position:absolute;right:-14px;bottom:-28px;display:flex;gap:10px;align-items:center;background:#fff;border:1px solid #dce8ef;border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,.20);padding:12px 14px;color:#17364f}
+    .ui-note>span{display:grid;place-items:center;width:34px;height:34px;background:#eaf7e2;border-radius:11px;color:#59972a}
+    .ui-note .icon{width:18px;height:18px}
+    .ui-note strong{display:block;font-size:11px}
+    .ui-note small{display:block;font-size:9px;color:#71879a;margin-top:3px}
+    .preview-disclaimer{font-size:10px;color:#b7cede;margin-top:35px;text-align:center;letter-spacing:.01em}
+    /* Interactive hero feature preview */
+    .app-preview-tabs{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:5px;
+      margin-top:15px;
+      padding:4px;
+      background:#eaf1f7;
+      border-radius:11px;
+    }
+    .app-preview-tab{
+      min-width:0;
+      padding:9px 4px;
+      border:0;
+      border-radius:8px;
+      background:transparent;
+      color:#58728a;
+      font-family:Outfit,sans-serif;
+      font-size:10px;
+      font-weight:800;
+      cursor:pointer;
+      transition:background .2s,color .2s,box-shadow .2s;
+    }
+    .app-preview-tab:hover{
+      background:#f7fbff;
+      color:#173a5d;
+    }
+    .app-preview-tab.active{
+      background:#fff;
+      color:#4f922b;
+      box-shadow:0 2px 8px rgba(15,48,75,.10);
+    }
+    .app-preview-tab:focus-visible{
+      outline:2px solid #3889ca;
+      outline-offset:2px;
+    }
+    .app-preview-panel[hidden]{
+      display:none!important;
+    }
+    .app-preview-panel{
+      animation:previewFade .22s ease;
+    }
+    @keyframes previewFade{
+      from{opacity:.4;transform:translateY(4px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    @media(max-width:480px){
+      .app-preview-tabs{gap:3px;padding:3px;margin-top:11px}
+      .app-preview-tab{font-size:8px;padding:8px 2px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .app-preview-panel{animation:none}
+    }
+
+    /* Proof */
+    .proof{border-bottom:1px solid #243B50;background:#101F32}
+    .proof-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:26px;padding:22px 0}
+    .proof-school{display:flex;gap:12px;align-items:center}
+    .proof-logo{width:56px;height:56px;padding:4px;border:1px solid #34485D;border-radius:13px;background:#fff;object-fit:contain;flex:none}
+    .proof-overline{font-size:10px;color:#A3D977;font-weight:850;letter-spacing:.09em;text-transform:uppercase}
+    .proof-school strong{display:block;font-size:14px;color:#FFFFFF;margin-top:3px}
+    .proof-school small{display:block;font-size:11px;color:#C3CEDA;margin-top:2px}
+    .proof-line{border-left:1px solid #34485D;padding-left:26px}
+    .proof-line strong{display:block;font-size:17px;font-weight:800;color:#FFFFFF}
+    .proof-line span{display:block;font-size:12px;color:#C3CEDA;margin-top:4px}
+    .proof-line .proof-overline{color:#A3D977}
+    .video-trigger{display:inline-flex;gap:11px;align-items:center;min-height:55px;padding:6px 15px 6px 7px;border:1px solid #40576C;background:#1D3248;color:#FFFFFF;border-radius:13px;white-space:nowrap;box-shadow:none}
+    .video-trigger:hover{border-color:#A3D977;background:#29445D}
+    .video-trigger small{color:#C3CEDA}
+    .video-thumb{position:relative;width:81px;height:45px;border-radius:8px;background:#17314b url('https://img.youtube.com/vi/Jo3HvL2D2wY/hqdefault.jpg') center/cover no-repeat;overflow:hidden;flex:none}
+    .video-thumb::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.18)}
+    .video-thumb i{position:absolute;z-index:1;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:25px;height:25px;background:#fff;color:#488c20;border-radius:50%}
+    .video-thumb .icon{width:12px;height:12px;fill:currentColor;stroke-width:0;margin-left:2px}
+    .video-trigger>span:last-child{text-align:left;font-size:12px;font-weight:850}
+    .video-trigger small{display:block;color:#738a9f;font-size:10px;margin-top:3px;font-weight:600}
+    /* Value */
+    .value-section{background:#f8fbfe}
+    .value-section .section-header{text-align:center;max-width:720px;margin:0 auto}
+    .value-section .section-heading,.value-section .section-lead{margin-left:auto;margin-right:auto}
+    .value-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:38px}
+    .value-card{border-radius:22px;border:1px solid #e2eaf0;padding:27px 26px 25px;background:#fff;box-shadow:0 9px 28px rgba(11,35,65,.035)}
+    .value-icon{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;background:#eaf6ff;color:#2286ce}
+    .value-card:nth-child(2) .value-icon{background:#edf8e5;color:#659e34}
+    .value-card:nth-child(3) .value-icon{background:#f1edff;color:#7663ca}
+    .value-icon .icon{width:23px;height:23px}
+    .value-card h3{font-family:Fredoka,Outfit,sans-serif;font-weight:600;font-size:24px;letter-spacing:-.025em;color:var(--navy);margin:18px 0 9px}
+    .value-card p{font-size:14px;line-height:1.68;color:#657b8d;margin:0}
+    /* Why TrackEDU: school-friendly introduction */
+    .why-trackedu{
+      padding:65px 0;
+      background:#f8fbfe;
+    }
+    .why-trackedu-head{
+      max-width:720px;
+      margin:0 auto 30px;
+      text-align:center;
+    }
+    .why-trackedu-head h2{
+      margin:12px 0;
+      font-size:clamp(30px,4vw,46px);
+    }
+    .why-trackedu-head p{
+      color:#597187;
+      font-size:16px;
+      line-height:1.6;
+      margin:0;
+    }
+    .why-trackedu-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:16px;
+    }
+    .why-trackedu-card{
+      padding:25px;
+      border:1px solid #dce7ef;
+      border-radius:20px;
+      background:#fff;
+      text-align:center;
+    }
+    .why-trackedu-card.solution{
+      background:#f1fae9;
+      border-color:#cfe7ba;
+    }
+    .why-trackedu-icon{
+      display:grid;
+      place-items:center;
+      width:50px;
+      height:50px;
+      margin:0 auto 15px;
+      border-radius:15px;
+      background:#eaf6ff;
+      color:#237dc2;
+    }
+    .why-trackedu-card.solution .why-trackedu-icon{
+      background:#e0f2ce;
+      color:#548b25;
+    }
+    .why-trackedu-icon svg{
+      width:25px;
+      height:25px;
+    }
+    .why-trackedu-card h3{
+      margin:0 0 9px;
+      color:#071c33;
+      font-size:20px;
+    }
+    .why-trackedu-card p{
+      margin:0;
+      color:#597187;
+      font-size:14px;
+      line-height:1.6;
+    }
+    .why-trackedu-founder{
+      margin:24px 0 0;
+      text-align:center;
+      color:#355a4f;
+      font-size:14px;
+      font-weight:800;
+    }
+    @media(max-width:650px){
+      .why-trackedu{
+        padding:45px 0;
+      }
+      .why-trackedu-grid{
+        grid-template-columns:1fr;
+        gap:11px;
+      }
+      .why-trackedu-card{
+        padding:21px;
+      }
+      .why-trackedu-head{
+        margin-bottom:23px;
+      }
+      .why-trackedu-head p{
+        font-size:14px;
+      }
+      .why-trackedu-founder{
+        font-size:12px;
+      }
+    }
+
+    /* Before and after comparisons */
+    .before-after-section{
+      padding:48px 0 30px;
+      background:#ffffff;
+      border-bottom:1px solid #e5edf3;
+    }
+
+    .before-after-heading{
+      max-width:800px;
+      margin:0 auto;
+      text-align:center;
+    }
+
+    .before-after-heading .section-heading{
+      max-width:none;
+      margin:12px auto 0;
+      font-size:clamp(25px,2.8vw,36px);
+      white-space:nowrap;
+    }
+
+    .before-after-heading .section-lead{
+      max-width:680px;
+      margin:13px auto 0;
+      font-size:15px;
+      line-height:1.6;
+    }
+
+    .before-after-switch{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:5px;
+      width:min(100%,440px);
+      margin:27px auto 20px;
+      padding:5px;
+      background:#edf4f8;
+      border:1px solid #dfe9ef;
+      border-radius:14px;
+    }
+
+    .before-after-tab{
+      min-width:0;
+      min-height:45px;
+      padding:10px 12px;
+      border:0;
+      border-radius:10px;
+      background:transparent;
+      color:#526e82;
+      font-size:13px;
+      font-weight:800;
+      line-height:1.3;
+      cursor:pointer;
+    }
+
+    .before-after-tab.active{
+      background:#ffffff;
+      color:#437c24;
+      box-shadow:0 3px 12px rgba(7,28,51,.09);
+    }
+
+    .before-after-panel[hidden]{
+      display:none!important;
+    }
+
+    .before-after-panel{
+      width:min(1200px,100%);
+      max-width:100%;
+      margin:0 auto;
+    }
+
+    .before-after-image-link{
+      display:block;
+      width:100%;
+      overflow:hidden;
+      border:0;
+      border-radius:0;
+      background:#f4f8fb;
+      box-shadow:none;
+    }
+
+    .before-after-image-link img{
+      display:block;
+      width:100%;
+      height:auto;
+      aspect-ratio:2 / 1;
+      object-fit:contain;
+    }
+
+    .before-after-panel>p{
+      max-width:900px;
+      margin:0 auto;
+      padding:18px 20px 0;
+      text-align:center;
+      color:#476679;
+      font-size:clamp(13px,1.1vw,16px);
+      font-weight:750;
+      line-height:1.45;
+    }
+
+    .before-after-note{
+      max-width:820px;
+      margin:0 auto;
+      padding:7px 20px 0;
+      text-align:center;
+      color:#718697;
+      font-size:11px;
+      font-weight:400;
+      line-height:1.5;
+    }
+
+    @media(max-width:650px){
+      .before-after-section{
+        padding:35px 0 24px;
+      }
+
+      .before-after-heading .section-heading{
+        font-size:clamp(27px,7.5vw,35px);
+        white-space:normal;
+        text-wrap:balance;
+      }
+
+      .before-after-heading .section-lead{
+        font-size:13px;
+        line-height:1.5;
+      }
+
+      .before-after-switch{
+        margin:21px auto 15px;
+        gap:4px;
+        padding:4px;
+      }
+
+      .before-after-tab{
+        min-height:46px;
+        padding:9px 6px;
+        font-size:12px;
+      }
+
+      .before-after-image-link{
+        border-radius:0;
+        box-shadow:none;
+      }
+
+      .before-after-panel>p{
+        margin:0 auto;
+        padding:13px 17px 0;
+        font-size:12px;
+      }
+
+      .before-after-note{
+        margin:0 auto;
+        padding:6px 17px 0;
+        font-size:10px;
+      }
+    }
+
+    /* Flagship platform */
+    .flagship-section {
+      background:linear-gradient(180deg,#f5fbf2 0%,#ffffff 100%);
+    }
+
+    .flagship-grid {
+      display:grid;
+      grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+      align-items:center;
+      gap:clamp(24px,3.8vw,48px);
+    }
+
+    .flagship-copy {
+      min-width:0;
+    }
+
+    .flagship-copy .section-heading {
+      max-width:520px;
+      font-size:clamp(34px,3.5vw,49px);
+    }
+
+    .flagship-copy .section-lead {
+      max-width:490px;
+      margin-bottom:25px;
+    }
+
+    .flagship-preview {
+      min-width:0;
+      padding:14px;
+      border:1px solid #dce9d8;
+      border-radius:30px;
+      background:#ffffff;
+      box-shadow:0 20px 55px rgba(7,28,51,.08);
+    }
+
+    .flagship-preview .hero-visual {
+      width:100%;
+      min-width:0;
+      max-width:none;
+      margin:0;
+    }
+
+    .flagship-preview .app-display {
+      transform:none;
+    }
+
+    .flagship-preview .ui-note {
+      display:none;
+    }
+
+    @media(max-width:1050px) {
+      .flagship-grid {
+        grid-template-columns:1fr;
+        gap:32px;
+      }
+
+      .flagship-preview {
+        width:100%;
+        max-width:650px;
+        margin-inline:auto;
+      }
+    }
+
+    @media(max-width:650px) {
+      .flagship-preview {
+        padding:9px;
+        border-radius:21px;
+      }
+
+      .flagship-copy .section-heading {
+        font-size:clamp(32px,8.5vw,40px);
+      }
+
+      .flagship-copy .btn {
+        width:100%;
+        white-space:normal;
+        text-align:center;
+      }
+    }
+
+    /* Product */
+    .product-grid{display:grid;grid-template-columns:1fr .95fr;gap:65px;align-items:center}
+    .product-copy .section-lead{max-width:545px}
+    .feature-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin:23px 0 29px}
+    .feature-item{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#38546b;font-weight:700;line-height:1.45}
+    .feature-item .icon{width:17px;height:17px;color:#76b334;margin-top:1px}
+    .product-visual{position:relative;min-width:0}
+    .product-image{position:relative;overflow:hidden;border-radius:27px;background:#e7f0f5;border:1px solid #dfe8ee;box-shadow:var(--shadow-strong)}
+    .product-image img{aspect-ratio:1.36;object-fit:cover;width:100%}
+    .image-caption{position:absolute;bottom:13px;left:13px;right:13px;display:flex;align-items:center;gap:10px;padding:11px 13px;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.95);border-radius:14px;box-shadow:0 8px 24px rgba(7,28,51,.09);color:#173d5d}
+    .image-caption .icon{color:#70a83d}
+    .image-caption strong{font-size:12px}
+    .image-caption span{font-size:11px;color:#5d7285;margin-left:auto}
+    .support-note{margin-top:21px;padding:14px 17px;display:flex;align-items:flex-start;gap:10px;border-radius:13px;background:#f3f9ee;border:1px solid #dbeacd;color:#46663a;font-size:12px;line-height:1.55}
+    .support-note .icon{width:17px;height:17px;flex:none;color:#6d9d32}
+    /* Training */
+    .training-section{padding:0 0 85px;background:#fff}
+    .training-banner{display:grid;grid-template-columns:56px 1fr auto;gap:20px;align-items:center;padding:25px 29px;background:linear-gradient(100deg,#eff8e5,#f4fbfa 70%,#eef6fd);border:1px solid #d7e9d1;border-radius:24px}
+    .training-icon{width:52px;height:52px;display:grid;place-items:center;color:#528c24;background:#fff;border:1px solid #dae9cd;border-radius:16px}
+    .training-icon .icon{width:25px;height:25px}
+    .training-banner strong{display:block;font-size:19px;color:#173c35;font-weight:850}
+    .training-banner p{margin:5px 0 0;font-size:13px;color:#4f716a;line-height:1.6;max-width:760px}
+    .training-banner .btn{font-size:12px;min-height:44px}
+    /* Other products */
+    .more-section{background:#f7fbfe;border-top:1px solid #ecf1f5;border-bottom:1px solid #e4ecf1;padding:68px 0}
+    .more-top{display:flex;justify-content:space-between;align-items:end;gap:30px}
+    .more-top .section-heading{font-size:clamp(29px,3.2vw,39px);margin-top:12px}
+    .more-top>p{max-width:400px;color:#6e8394;font-size:14px;line-height:1.6;margin:0}
+    .more-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:27px}
+    .other-card{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:16px;background:#fff;border:1px solid #deeaf1;border-radius:20px;padding:23px;box-shadow:0 7px 22px rgba(9,35,60,.04);transition:transform .18s,border-color .18s,box-shadow .18s}
+    .other-card:hover{transform:translateY(-3px);border-color:#b4d0e2;box-shadow:var(--shadow)}
+    .other-icon{display:grid;place-items:center;width:50px;height:50px;border-radius:15px;background:#e9f5ff;color:#237dc2}
+    .other-card:nth-child(2) .other-icon{background:#fff7e2;color:#b27a16}
+    .other-icon .icon{width:23px;height:23px}
+    .other-card h3{font-size:17px;font-weight:850;margin:0 0 5px;color:#173651}
+    .other-card p{font-size:12px;line-height:1.52;color:#6a8091;margin:0}
+    .other-arrow{width:19px;height:19px;color:#3d80b1}
+
+    /* Combined school products enquiry */
+    .school-bundle{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:28px;
+      margin-top:22px;
+      padding:25px 28px;
+      border:1px solid #d6e9c8;
+      border-radius:20px;
+      background:linear-gradient(110deg,#edf9e8,#f5fbf5);
+    }
+    .school-bundle-copy{
+      min-width:0;
+    }
+    .school-bundle .eyebrow{
+      color:#568a2c;
+    }
+    .school-bundle h3{
+      margin:8px 0;
+      font-family:Fredoka,Outfit,sans-serif;
+      font-size:24px;
+      font-weight:600;
+      color:#193e30;
+    }
+    .school-bundle p{
+      margin:0;
+      max-width:600px;
+      font-size:13px;
+      line-height:1.6;
+      color:#557064;
+    }
+    .school-bundle .btn{
+      flex-shrink:0;
+      white-space:normal;
+      text-align:center;
+    }
+
+    @media(max-width:760px){
+      .school-bundle{
+        flex-direction:column;
+        align-items:stretch;
+        gap:18px;
+        margin-top:16px;
+        padding:22px 20px;
+      }
+      .school-bundle h3{
+        font-size:22px;
+      }
+      .school-bundle .btn{
+        width:100%;
+        min-height:48px;
+      }
+    }
+
+    /* FAQs */
+    .faq-section{padding:70px 0 80px}
+    .faq-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:60px;align-items:start}
+    .faq-layout .section-heading{font-size:clamp(29px,3.2vw,40px)}
+    .faq-box{display:grid;gap:11px}
+    .faq-box details{border-radius:15px;background:#fff;border:1px solid #dce7ef;overflow:hidden}
+    .faq-box details[open]{box-shadow:0 10px 24px rgba(7,28,51,.055)}
+    .faq-box summary{list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 20px;cursor:pointer;font-size:14px;font-weight:800;color:#173651}
+    .faq-box summary::-webkit-details-marker{display:none}
+    .faq-box summary::after{content:'+';color:#318bc9;font-size:23px;line-height:1;font-weight:600;flex:none}
+    .faq-box details[open] summary::after{content:'−'}
+    .faq-box p{font-size:13px;line-height:1.7;color:#5e778a;margin:0;padding:0 20px 20px}
+    /* CTA */
+    .end-section{padding:0 0 84px}
+    .end-panel{position:relative;overflow:hidden;border-radius:28px;padding:49px 54px;color:#fff;background:linear-gradient(110deg,#09213a,#123d60)}
+    .end-panel::after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.10);border-radius:50%;right:-110px;top:-110px;box-shadow:0 0 0 65px rgba(255,255,255,.026)}
+    .end-panel>*{position:relative;z-index:1}
+    .end-panel .eyebrow{color:#b2d0e5}
+    .end-panel h2{font-size:clamp(31px,3.6vw,47px);color:#fff;margin:12px 0 0;max-width:650px}
+    .end-panel h2 em{font-style:normal;color:#b4e577}
+    .end-panel p{max-width:650px;font-size:15px;line-height:1.65;color:#d1e1ed;margin:15px 0 0}
+    .end-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}
+    /* Footer */
+    .site-footer{background:#071727;color:#b8c9d8;padding:54px 0 0}
+    .footer-grid{display:grid;grid-template-columns:1.35fr .85fr .85fr 1fr;gap:44px}
+    .footer-brand .brand{color:#fff}
+    .footer-brand>p{font-size:13px;line-height:1.65;max-width:350px;margin:17px 0 0;color:#a7b9c8}
+    .footer-col{display:flex;flex-direction:column;gap:11px}
+    .footer-col h3{margin:7px 0 6px;color:#b5e27b;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:900}
+    .footer-col a{font-size:12px;line-height:1.5;color:#bdccd8}
+    .footer-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+    .footer-legal{display:flex;justify-content:space-between;gap:30px;margin-top:45px;padding:20px 0 26px;border-top:1px solid rgba(255,255,255,.12)}
+    .footer-legal p{font-size:10px;color:#849bae;line-height:1.65;margin:0}
+    .footer-legal a{color:#c7d5e0}
+    /* Video modal */
+    .video-dialog{position:fixed;inset:0;width:min(450px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;background:#081626;border:1px solid rgba(255,255,255,.2);border-radius:19px;color:#fff;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.45)}
+    .video-dialog::backdrop{background:rgba(2,12,23,.87);backdrop-filter:blur(8px)}
+    .video-dialog-head{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:10px 13px;font-size:12px;font-weight:800}
+    .video-dialog-head button{width:35px;height:35px;background:#17324b;color:#fff;border:1px solid rgba(255,255,255,.17);border-radius:10px;display:grid;place-items:center}
+    .video-dialog-head .icon{width:17px;height:17px}
+    .video-frame{position:relative;width:min(100%,calc((100dvh - 112px)*.5625));max-width:100%;aspect-ratio:9/16;background:#000;margin:0 auto}
+    .video-frame iframe{display:block;width:100%;height:100%;border:0}
+    /* responsive */
+    @media(max-width:1100px){
+      .header-inner{gap:16px}.nav-links{gap:17px}.header-actions .btn:first-child{display:none}
+      .hero-grid{gap:30px}.hero h1{font-size:clamp(43px,4.9vw,62px)}
+      .app-body{grid-template-columns:65px minmax(0,1fr)}.app-main{padding:18px 15px}
+    }
+    @media(max-width:900px){
+      .nav-links,.header-actions{display:none}.menu-btn{display:flex}
+      .mobile-nav{
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        height:calc(100vh - 76px);
+        height:calc(100dvh - 76px);
+        z-index:100;
+        display:none;
+        flex-direction:column;
+        background:#fff;
+        border-top:1px solid #e5eef4;
+        border-bottom:0;
+        box-shadow:none;
+        padding:18px 24px max(28px,env(safe-area-inset-bottom));
+        overflow-y:auto;
+        overscroll-behavior:contain;
+        -webkit-overflow-scrolling:touch;
+      }
+      .mobile-nav.open{
+        display:flex;
+      }
+      .mobile-nav a{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        flex-shrink:0;
+        font-size:15px;
+        font-weight:700;
+        color:#34546d;
+        padding:17px 4px;
+        border-bottom:1px solid #edf2f5;
+      }
+      .mobile-nav .btn{
+        justify-content:center;
+        color:#082414;
+        background:#97d151;
+        border-bottom:0;
+        margin-top:22px;
+        min-height:54px;
+        border-radius:14px;
+      }
+      @media(max-width:650px){
+        .mobile-nav{
+          top:100%;
+          height:calc(100vh - 65px);
+          height:calc(100dvh - 65px);
+          padding:18px 20px max(28px,env(safe-area-inset-bottom));
+        }
+      }
+      .hero-grid{grid-template-columns:minmax(0,1fr);max-width:720px;padding:43px 0 45px;gap:26px;min-height:0}
+      .hero-artwork{width:100%;max-width:620px;margin-inline:auto}
+      .hero h1{max-width:710px;font-size:clamp(46px,7vw,65px)}
+      .hero-visual{max-width:600px;width:100%;margin-inline:auto}.app-display{transform:none}
+      .proof-inner{grid-template-columns:1fr auto;gap:18px}.proof-line{grid-column:1/-1;grid-row:2;border-left:0;border-top:1px solid #e5edf2;padding:15px 0 0}
+      .product-grid{grid-template-columns:1fr;gap:37px}.product-visual{max-width:690px}.training-banner{grid-template-columns:48px 1fr}.training-banner .btn{grid-column:2;justify-self:start}
+      .faq-layout{grid-template-columns:1fr;gap:27px}.footer-grid{grid-template-columns:1.4fr 1fr 1fr;gap:32px}.footer-brand{grid-column:1/-1}
+    }
+    @media(max-width:650px){
+      .wrap{width:calc(100% - 34px)}
+      .section{padding:60px 0}
+      .header-inner{min-height:65px}.brand{font-size:24px}.brand img{height:33px;width:33px}
+      .hero-grid{
+        padding:15px 0 16px;
+        gap:12px;
+      }
+      .hero-kicker{
+        font-size:10px;
+        line-height:1.4;
+        letter-spacing:.065em;
+      }
+      .hero h1{
+        font-size:clamp(33px,8.1vw,44px);
+        line-height:1.09;
+        margin-top:12px;
+        letter-spacing:-.035em;
+        text-wrap:balance;
+      }
+      .hero-artwork-frame{
+        aspect-ratio:1;
+        min-height:0;
+        border-radius:20px;
+      }
+      .hero-copy>p{
+        font-size:14px;
+        line-height:1.5;
+        margin-top:13px;
+        max-width:560px;
+      }
+      .hero-actions{
+        display:grid;
+        grid-template-columns:minmax(0,1fr);
+        gap:9px;
+        margin-top:18px;
+      }
+      .hero-actions .btn{
+        width:100%;
+        min-width:0;
+        min-height:48px;
+        white-space:normal;
+        text-align:center;
+        padding:11px 12px;
+        font-size:12.5px;
+        line-height:1.35;
+      }
+      .hero-badges{
+        gap:8px 13px;
+        margin-top:15px;
+      }
+      .hero-badges span{
+        font-size:11px;
+        line-height:1.35;
+      }
+      .app-body{grid-template-columns:48px minmax(0,1fr);min-height:auto}.app-side{padding:11px 5px;gap:8px}.app-side-logo{width:27px;height:27px;margin:0 auto 4px}.app-main{padding:14px 10px 13px}
+      .app-main h2{font-size:16px}.app-overline,.app-chip{font-size:8px}.app-chip{padding:6px 7px}
+      .app-stats{gap:5px;margin-top:11px}.app-stat{padding:9px 6px;border-radius:9px}.app-stat small{font-size:7.5px}.app-stat strong{font-size:17px;margin-top:4px}
+      .app-lower{grid-template-columns:1fr 1fr;gap:6px;margin-top:7px}.app-pane{padding:9px 7px;border-radius:9px}.app-pane h3{font-size:9px;margin-bottom:9px}.house-row{grid-template-columns:6px minmax(0,1fr) auto;gap:4px;font-size:7px;margin-top:8px}.house-row strong{font-size:7px}.house-dot{width:6px;height:6px}.house-track{height:3px;margin:4px 0 0 10px}
+      .activity-item{font-size:7.5px;gap:4px;padding:7px 0}.activity-icon{width:19px;height:19px;border-radius:6px}.activity-icon .icon{width:11px;height:11px}
+      .ui-note{bottom:-19px;right:1px;padding:8px 9px;gap:7px;border-radius:10px}.ui-note>span{width:24px;height:24px;border-radius:7px}.ui-note .icon{width:13px;height:13px}.ui-note strong{font-size:9px}.ui-note small{font-size:7px}.preview-disclaimer{margin-top:29px;font-size:9px}
+      .proof-inner{grid-template-columns:minmax(0,1fr);padding:21px 0;gap:13px}.proof-school{gap:10px}.proof-logo{width:48px;height:48px}.proof-line{grid-column:auto;grid-row:auto;border-top:0;padding:0}.proof-line strong{font-size:15px}.proof-line span{font-size:11px}.proof-inner .video-trigger{justify-self:start;margin-top:3px}
+      .section-heading{font-size:clamp(30px,8.5vw,40px)}.section-lead{font-size:15px;margin-top:12px}
+      .value-grid{grid-template-columns:1fr;gap:12px;margin-top:25px}.value-card{display:grid;grid-template-columns:46px 1fr;column-gap:14px;padding:20px}.value-icon{width:43px;height:43px;border-radius:13px;grid-row:span 2}.value-icon .icon{width:20px;height:20px}.value-card h3{font-size:21px;margin:0 0 4px}.value-card p{font-size:12.5px;line-height:1.57}
+      .feature-stack{grid-template-columns:1fr;gap:13px;margin:20px 0 25px}.feature-item{font-size:13px}
+      .product-image{border-radius:19px}.product-image img{aspect-ratio:1.13}.image-caption{bottom:8px;left:8px;right:8px;padding:9px}.image-caption strong{font-size:10px}.image-caption span{font-size:9px}
+      .training-section{padding-bottom:55px}.training-banner{grid-template-columns:43px minmax(0,1fr);gap:12px;padding:19px}.training-icon{width:43px;height:43px;border-radius:12px}.training-icon .icon{width:21px;height:21px}.training-banner strong{font-size:16px}.training-banner p{font-size:12px}.training-banner .btn{grid-column:1/-1;justify-self:stretch;margin-top:2px}
+      .more-section{padding:53px 0}.more-top{display:block}.more-top .section-heading{font-size:30px}.more-top>p{font-size:13px;margin-top:9px}.more-grid{grid-template-columns:1fr;gap:10px;margin-top:21px}.other-card{grid-template-columns:42px 1fr 18px;gap:12px;padding:17px}.other-icon{width:42px;height:42px;border-radius:12px}.other-icon .icon{width:20px;height:20px}.other-card h3{font-size:15px}.other-card p{font-size:11px}
+      .faq-section{padding:58px 0}.faq-box summary{font-size:13px;padding:16px}.faq-box p{padding:0 16px 17px;font-size:12px}
+      .end-section{padding:0 0 55px}.end-panel{padding:32px 23px;border-radius:21px}.end-panel h2{font-size:34px}.end-panel p{font-size:13px}.end-actions{display:grid;grid-template-columns:1fr;gap:9px}.end-actions .btn{white-space:normal}
+      .site-footer{padding-top:40px}.footer-grid{grid-template-columns:1fr 1fr;gap:26px 17px}.footer-brand{grid-column:1/-1}.footer-col h3{font-size:10px}.footer-col a{font-size:11px}.footer-legal{display:block;margin-top:32px}.footer-legal p+p{margin-top:10px}
+    }
+    /* Phone-friendly hero, navigation, proof and interactive preview */
+    @media(max-width:650px){
+      .hero-artwork{
+        width:calc(100% + 34px);
+        max-width:none;
+        margin-left:-17px;
+        margin-right:-17px;
+      }
+      .hero-artwork-frame{
+        width:100%;
+        aspect-ratio:1;
+        border-radius:0;
+        box-shadow:none;
+      }
+      .hero-artwork-frame img{
+        display:block;
+        width:100%;
+        height:100%;
+        object-fit:contain;
+        object-position:center;
+      }
+      .hero-badges .icon{width:15px;height:15px}
+      .mobile-nav a{min-height:52px;line-height:1.4}
+      .proof-inner .video-trigger{max-width:100%;white-space:normal}
+      .flagship-preview{overflow:hidden}
+      .flagship-preview .app-display{border-radius:15px;box-shadow:0 12px 26px rgba(7,28,51,.10)}
+      .flagship-preview .app-main{padding:12px 9px}
+      .flagship-preview .app-preview-tab{min-height:38px;font-size:clamp(9px,2.6vw,11px);line-height:1.2}
+      .flagship-preview .app-stat small{font-size:clamp(8px,2vw,10px)}
+      .flagship-preview .app-stat strong{font-size:clamp(15px,4vw,19px)}
+      .flagship-preview .app-pane h3{line-height:1.3}
+      .flagship-preview .activity-item{line-height:1.4;overflow-wrap:anywhere}
+      .more-top>p{max-width:none}
+    }
+    @media(max-width:420px){
+      .hero h1{font-size:clamp(32px,8.2vw,37px)}
+      .hero-badges{
+        display:flex;
+        flex-wrap:nowrap;
+        align-items:center;
+        justify-content:space-between;
+        gap:5px;
+        width:100%;
+      }
+      .hero-badges span{
+        display:inline-flex;
+        flex:0 1 auto;
+        min-width:0;
+        gap:3px;
+        font-size:clamp(8px,2.15vw,10px);
+        line-height:1.2;
+        white-space:nowrap;
+        letter-spacing:-.15px;
+      }
+      .hero-badges .icon{
+        width:11px;
+        height:11px;
+        flex:none;
+      }
+      .flagship-preview .app-body{grid-template-columns:36px minmax(0,1fr)}
+      .flagship-preview .app-side{padding:10px 3px;gap:5px}
+      .flagship-preview .app-side-item{height:27px}
+      .flagship-preview .app-main{padding:10px 6px}
+      .flagship-preview .app-lower{gap:5px}
+      .flagship-preview .app-pane{padding:8px 5px}
+      .flagship-preview .activity-icon{display:none}
+    }
+    @media(max-width:370px){.hero h1{font-size:34px}.app-stats{grid-template-columns:1fr 1fr 1fr}.app-chip{display:none}.ui-note{display:none}.footer-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;transform:none!important}}
+
+    /* School launch programme, immediately below hero */
+    .launch-band{padding:20px 0;background:#f2f9ea;border-bottom:1px solid #d9eac9}
+    .launch-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:25px;align-items:center}
+    .launch-eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:850;color:#47791f}
+    .launch-band h2{margin:4px 0 5px;color:#183b29;font:600 clamp(21px,2.2vw,27px)/1.2 Fredoka,Outfit,sans-serif}
+    .launch-band p{font-size:13px;color:#455b4b;line-height:1.55;margin:0;max-width:900px}
+    .launch-band p strong{color:#245b27}
+    .launch-eligibility{
+      font-size:11px!important;
+      color:#61766b!important;
+      margin-top:8px!important;
+    }
+
+    .launch-details{
+      margin-top:10px;
+      max-width:850px;
+    }
+
+    .launch-details summary{
+      display:list-item;
+      width:fit-content;
+      cursor:pointer;
+      color:#397324;
+      font-size:12px;
+      font-weight:800;
+      padding:5px 0;
+      text-decoration:underline;
+      text-underline-offset:3px;
+    }
+
+    .launch-details summary:hover{
+      color:#24591c;
+    }
+
+    .launch-details summary:focus-visible{
+      outline:2px solid #397324;
+      outline-offset:3px;
+    }
+
+    .launch-details-content{
+      margin-top:8px;
+      padding:13px 15px;
+      background:rgba(255,255,255,.65);
+      border:1px solid #d6e8c6;
+      border-radius:12px;
+    }
+
+    .launch-details-content p{
+      font-size:11px;
+      line-height:1.6;
+      margin:0 0 9px;
+      color:#506854;
+    }
+
+    .launch-details-content p:last-child{
+      margin-bottom:0;
+    }
+    .launch-actions{display:flex;flex-direction:column;gap:8px;min-width:207px}
+    .launch-actions .btn{min-height:45px;font-size:12px;white-space:normal;text-align:center}
+
+    .launch-copy-mobile,
+    .launch-eligibility-mobile{
+      display:none;
+    }
+
+    @media(max-width:650px){
+      .launch-copy-desktop,
+      .launch-eligibility-desktop{
+        display:none;
+      }
+
+      .launch-copy-mobile,
+      .launch-eligibility-mobile{
+        display:block;
+      }
+    }
+    /* Accessible looping trust strip */
+    .trust-ribbon{background:#fff;border-bottom:1px solid #e5edf3;padding:16px 0 17px;overflow:hidden}
+    .trust-heading{text-align:center;margin:0 0 12px;color:#5d7286;font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:850}
+    .trust-window{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#bfd5e6 transparent;overscroll-behavior-x:contain}
+    .trust-track{display:flex;width:max-content;align-items:center;gap:12px;animation:trustTravel 48s linear infinite}
+    .trust-ribbon:hover .trust-track,.trust-ribbon:focus-within .trust-track{animation-play-state:paused}
+    .trust-item{display:flex;align-items:center;gap:10px;width:230px;min-height:65px;padding:10px 13px;background:#f8fbfd;border:1px solid #e0eaf2;border-radius:14px}
+    .trust-item svg{color:#448d2c;width:21px;height:21px;flex:0 0 21px}
+    .trust-item strong{display:block;font-size:11px;color:#14344e;line-height:1.2}
+    .trust-item small{display:block;color:#637b8d;font-size:10px;line-height:1.35;margin-top:3px}
+    @keyframes trustTravel{to{transform:translateX(-50%)}}
+    /* Demo preview modal, accessible native dialog */
+    .demo-dialog{position:fixed;margin:auto;width:min(870px,calc(100% - 28px));max-height:min(91dvh,930px);padding:0;border:1px solid #dae5ee;border-radius:23px;box-shadow:0 35px 100px rgba(3,16,29,.34);background:#fff;color:var(--ink);overflow:auto}
+    .demo-dialog::backdrop{background:rgba(4,19,35,.74);backdrop-filter:blur(6px)}
+    .demo-shell{padding:31px}
+    .demo-head{display:flex;align-items:start;justify-content:space-between;gap:14px;margin-bottom:16px}
+    .demo-head h2{margin:5px 0 0;font:600 clamp(26px,3vw,38px)/1.12 Fredoka,Outfit,sans-serif;color:var(--navy)}
+    .demo-eyebrow{color:#50802b;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.1em}
+    .demo-close{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;background:#edf3f8;color:#18344b;border:0;border-radius:12px}
+    .demo-qualifier{background:#f0f9e7;border:1px solid #d9edc6;padding:17px 19px;border-radius:16px}
+    .demo-qualifier strong{display:block;color:#213c2c;font-size:15px}
+    .demo-qualifier p{margin:5px 0 0;font-size:13px;color:#556f5a;line-height:1.55}
+    .demo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}
+    .demo-grid article{border:1px solid #e1ebf2;background:#f8fbfd;border-radius:16px;padding:17px}
+    .demo-grid svg{color:#3181ba;width:25px;height:25px;margin-bottom:11px}
+    .demo-grid strong{display:block;color:#203c53;font-size:13px;margin-bottom:6px}
+    .demo-grid p{color:#607689;font-size:12px;line-height:1.5;margin:0}
+    .demo-location{font-size:12px;line-height:1.6;background:#fff8e9;color:#765b22;border:1px solid #efe1ba;padding:13px 15px;border-radius:13px;margin:0 0 13px}
+    .demo-privacy{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#0d2947;color:#fff;padding:15px;border-radius:15px}
+    .demo-privacy strong{font-size:13px}.demo-privacy p{color:#ccdcea;font-size:11px;line-height:1.45;margin:4px 0 0}
+    .demo-privacy a{color:#fff;font-size:12px;font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+    .demo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
+    .demo-actions .btn{min-height:46px;font-size:12px}
+    @media(max-width:760px){.launch-inner{grid-template-columns:1fr;gap:13px}.launch-actions{flex-direction:row;flex-wrap:wrap}.launch-actions .btn{flex:1;min-width:180px}.trust-item{width:208px}.demo-shell{padding:21px}.demo-grid{grid-template-columns:1fr}.demo-grid article{padding:13px}.demo-grid svg{margin-bottom:6px}.demo-privacy{flex-wrap:wrap}.demo-actions{display:grid;grid-template-columns:1fr}.demo-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){.trust-track{animation:none!important}}
+
+    /* Compact school launch offer on phones */
+    @media(max-width:650px){
+      .launch-band{
+        padding:22px 0 24px;
+      }
+
+      .launch-inner{
+        gap:16px;
+      }
+
+      .launch-eyebrow{
+        font-size:10px;
+        letter-spacing:.065em;
+      }
+
+      .launch-band h2{
+        font-size:clamp(21px,5.8vw,26px);
+        line-height:1.2;
+        margin:7px 0 9px;
+      }
+
+      .launch-band p{
+        font-size:12.5px;
+        line-height:1.5;
+      }
+
+      .launch-eligibility{
+        font-size:11px!important;
+        line-height:1.45!important;
+        margin-top:10px!important;
+      }
+
+      .launch-details{
+        margin-top:9px;
+      }
+
+      .launch-details summary{
+        font-size:11.5px;
+        padding:4px 0;
+      }
+
+      .launch-actions{
+        display:grid;
+        grid-template-columns:minmax(0,1fr);
+        gap:9px;
+        min-width:0;
+      }
+
+      .launch-actions .btn{
+        width:100%;
+        min-width:0;
+        min-height:46px;
+        padding:10px 13px;
+        font-size:12px;
+        line-height:1.35;
+      }
+    }
+
+    /* Product choice: clear text, accessible on phone and desktop */
+    .product-choice-price{display:block;color:#246b33;font-size:14px;font-weight:850;margin-top:9px}
+    .product-choice-note{display:block;font-size:12px;font-weight:700;color:#526e82;margin-top:9px}
+
+    /* Compact, optional House Points software comparison */
+    .compare-section{padding:0 0 54px;background:#fff}
+    .compare-details{border:1px solid #dce7ef;border-radius:19px;background:#f8fbfd;overflow:hidden}
+    .compare-details summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:23px 26px;cursor:pointer}
+    .compare-details summary::-webkit-details-marker{display:none}
+    .compare-details summary:focus-visible{outline:3px solid #389eec;outline-offset:-5px}
+    .compare-summary-title{display:block;font:600 clamp(20px,2.3vw,27px)/1.2 Fredoka,Outfit,sans-serif;color:var(--navy)}
+    .compare-summary-copy{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
+    .compare-toggle{display:inline-flex;gap:8px;align-items:center;white-space:nowrap;font-size:12px;color:#286c2d;font-weight:850}
+    .compare-toggle::after{content:'+';font-size:23px;font-weight:500;line-height:1}
+    .compare-details[open] .compare-toggle::after{content:'−'}
+    .compare-body{border-top:1px solid #dce7ef;padding:22px 26px 25px}
+    .compare-body>p{margin:0 0 17px;color:var(--muted);font-size:13px;line-height:1.65}
+    .compare-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+    .compare-card{background:#fff;border:1px solid #dfe9f0;border-radius:13px;padding:15px}
+    .compare-card.featured{background:#eff9e9;border-color:#b9dda2}
+    .compare-card h3{font-size:15px;font-weight:850;color:#173a55;margin:0 0 7px}
+    .compare-card p{font-size:12px;line-height:1.55;color:#607587;margin:0}
+    .compare-card a{display:inline-block;margin-top:10px;font-size:11px;font-weight:800;color:#2b6f37;text-decoration:underline;text-underline-offset:2px}
+    .compare-note{font-size:11px!important;margin-top:15px!important}
+    @media(max-width:760px){.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.compare-section{padding-bottom:35px}.compare-details summary{padding:18px;align-items:flex-start}.compare-summary-title{font-size:20px}.compare-summary-copy{font-size:12px}.compare-toggle{font-size:0}.compare-toggle::after{font-size:23px}.compare-body{padding:16px}.compare-grid{grid-template-columns:1fr}.compare-card{padding:13px}}
+
+    /* Full-width homepage hero, with the original hero as a reliable fallback */
+    .hero--wide{background:#f5fff1}
+    .hero-wide-stage{
+  position:relative;
+  width:100%;
+  height:calc(100vw * 941 / 1672 - 120px);
+  overflow:hidden;
+}
+
+.hero-wide-image{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1672 / 941;
+  object-fit:contain;
+}
+    .hero-wide-actions{
+  position:absolute;
+  left:5.9%;
+  top:72%;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+    .hero-wide-actions .btn{min-height:clamp(42px,3.6vw,62px);font-size:clamp(11px,1.05vw,15px);padding:10px clamp(12px,1.35vw,22px)}
+    .hero-wide-actions .btn-white{background:#123650;color:#fff;border-color:#123650}
+    .hero-wide-actions .btn-white:hover{background:#1d4b6c;border-color:#1d4b6c}
+
+/* Small centred Watch Demo button */
+.hero-watch-demo{
+  position:absolute;
+  bottom:14px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:5;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding:9px 16px;
+  border:1px solid rgba(255,255,255,.65);
+  border-radius:30px;
+  background:rgba(8,35,55,.82);
+  color:#fff;
+  font-family:inherit;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+  white-space:nowrap;
+  backdrop-filter:blur(8px);
+  transition:background .2s ease;
+}
+
+.hero-watch-demo:hover{
+  background:#5d9d24;
+}
+
+.hero-watch-icon{
+  display:grid;
+  place-items:center;
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:#fff;
+  color:#123650;
+  font-size:10px;
+}
+    .hero-original-backup{display:none}
+    .hero--wide.hero-image-failed .hero-wide-stage{display:none}
+    .hero--wide.hero-image-failed .hero-original-backup{display:block}
+    .hero-backup-title{font-family:Fredoka,Outfit,sans-serif;font-weight:600;font-size:clamp(48px,5.1vw,72px);line-height:1.025;letter-spacing:-.04em;margin:14px 0 0;max-width:730px;color:#102d2a}
+    .hero-backup-title em{font-style:normal;color:#5d9d24}
+    @media(max-width:1100px){
+      .hero--wide:not(.hero-image-failed) .hero-wide-stage{display:none}
+      .hero--wide .hero-original-backup{display:block}
+      .hero-backup-title{font-size:clamp(43px,4.9vw,62px)}
+    }
+    @media(max-width:900px){.hero-backup-title{max-width:710px;font-size:clamp(46px,7vw,65px)}}
+    @media(max-width:650px){.hero-backup-title{font-size:clamp(33px,8.1vw,44px);line-height:1.09;margin-top:12px;letter-spacing:-.035em;text-wrap:balance}}
+    @media(max-width:420px){.hero-backup-title{font-size:clamp(32px,8.2vw,37px)}}
+    @media(max-width:370px){.hero-backup-title{font-size:34px}}
+
+    /* Phone copy stays short without changing the desktop/tablet message. */
+    .hero-description-mobile{display:none}
+    @media(max-width:650px){
+      .hero--wide .hero-original-backup .hero-description-full{display:none}
+      .hero--wide .hero-original-backup .hero-description-mobile{display:block}
+    }
+
+    /* Tighter original hero on tablets and phones. Desktop wide hero stays unchanged. */
+    @media (min-width:651px) and (max-width:1100px){
+      .hero--wide .hero-original-backup .hero-grid{
+        width:min(100% - 40px,900px);
+        max-width:900px;
+        padding:26px 0 28px;
+        gap:20px;
+      }
+      .hero--wide .hero-original-backup .hero-artwork{
+        max-width:780px;
+      }
+      .hero--wide .hero-original-backup .hero-artwork-frame{
+        aspect-ratio:1;
+      }
+      .hero--wide .hero-original-backup .hero-copy>p{
+        margin-top:10px;
+      }
+      .hero--wide .hero-original-backup .hero-actions{
+        margin-top:14px;
+      }
+      .hero--wide .hero-original-backup .hero-badges{
+        margin-top:7px;
+      }
+      .hero--wide .hero-original-backup .hero-grid{
+        gap:13px;
+      }
+    }
+    @media (max-width:650px){
+      .hero--wide .hero-original-backup .hero-grid{
+        padding:12px 0 10px;
+        gap:8px;
+      }
+      .hero--wide .hero-original-backup .hero-backup-title{
+        margin-top:8px;
+        line-height:1.06;
+      }
+      .hero--wide .hero-original-backup .hero-copy>p{
+        margin-top:9px;
+        line-height:1.43;
+        font-size:13.5px;
+      }
+      .hero--wide .hero-original-backup .hero-actions{
+        margin-top:12px;
+        gap:7px;
+      }
+      .hero--wide .hero-original-backup .hero-actions .btn{
+        min-height:46px;
+      }
+      .hero--wide .hero-original-backup .hero-badges{
+        margin-top:6px;
+        margin-bottom:0;
+      }
+      .hero--wide .hero-original-backup .hero-grid{
+        gap:5px;
+      }
+    }
+    /* Floating Book a Demo button */
+    .floating-demo-btn {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      z-index: 1000;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 22px;
+      border-radius: 50px;
+      background: #159b57;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .floating-demo-btn:hover {
+      background: #087a40;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .floating-demo-btn:focus-visible {
+      outline: 3px solid #173651;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 650px) {
+      .floating-demo-btn {
+        right: 14px;
+        bottom: 14px;
+        bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+        min-height: 48px;
+        padding: 12px 17px;
+        font-size: 13px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Floating demo booking button -->
+  <a
+    class="floating-demo-btn"
+    href="https://cal.com/trackedu-a9dbpy/30min"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Book a free TrackEDU demo, opens in a new tab"
+  >
+    Book a Demo
+  </a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm10 10v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 3 2 6-7"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8m-4-4v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v2a4 4 0 0 0 4 4m9-6h3v2a4 4 0 0 1-4 4"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 13h18M12 9H8a3 3 0 0 1 0-6c3 0 4 6 4 6Zm0 0h4a3 3 0 0 0 0-6c-3 0-4 6-4 6Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2 2 4-4"/></symbol>
+    <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="15" rx="2"/><path d="M7 22h10M12 18v4M8 8h8m-8 4h5"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 10 10-5 10 5-10 5-10-5Zm4 3v5c3 3 9 3 12 0v-5m4-3v7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.5 7.1.9-5.2 5 1.3 7L12 18l-6.3 3.4 1.3-7-5.2-5 7.1-.9L12 2Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Zm0 0v14"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://www.trackedu.net/" aria-label="TrackEDU home">
+        <img src="https://trackedu.github.io/common-assets/trackedulogono.png" alt="" width="37" height="37">
+        <span>Track<span>EDU</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-incidents" href="https://www.trackedu.net/behavior.html" target="_blank" rel="noopener noreferrer">School Incident Tracker</a>
+        <a class="nav-housepoints" href="https://www.trackedu.net/housepoints.html">House Points Tracker</a>
+
+
+      </nav>
+      <div class="header-actions">
+
+        <a
+          href="https://www.wonde.com/uk/application/trackedu/overview"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="View TrackEDU on Wonde"
+          style="
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            padding:7px 10px;
+            border:1px solid #cce8d8;
+            border-radius:999px;
+            background:#f0faf4;
+            color:#176b47;
+            font-size:11px;
+            font-weight:800;
+            white-space:nowrap;
+            text-decoration:none;
+          "
+        >
+          ✓ Listed on Wonde ↗
+        </a>
+
+        <button
+          type="button"
+          class="header-watch-demo"
+          onclick="document.querySelector('.trackedu-feature-video')?.scrollIntoView({behavior:'smooth'})">
+          <span aria-hidden="true">▶</span> Watch Demo
+        </button>
+
+        <a class="btn btn-create-school" href="https://housepoint.trackedu.net/?action=create-school">Create your school for free <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <button type="button" id="menuButton" class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true" inert>
+      <a href="https://www.trackedu.net/behavior.html" target="_blank" rel="noopener noreferrer" style="color:#1769aa">School Incident Tracker <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="https://www.trackedu.net/housepoints.html" style="color:#438522">House Points Tracker <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+
+      <a
+        href="https://www.wonde.com/uk/application/trackedu/overview"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="color:#176b47;"
+      >
+        ✓ Listed on Wonde
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+
+
+
+      <a class="btn" href="https://housepoint.trackedu.net/?action=create-school">Start Free 30-Day Pilot <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Edge-to-edge homepage hero. The original split hero remains as a backup. -->
+    <section class="hero hero--wide" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="sr-only">School incident tracking, student support and House Points software in one TrackEDU platform</h1>
+
+      <div class="hero-wide-stage">
+        <img
+          class="hero-wide-image"
+          src="https://trackedu-housepoints.web.app/trackedu_homepage_hero_optimised.webp?v=20261023"
+          alt="TrackEDU platform dashboard and happy students, showing House Points, recognition, incident recording, classroom tools and school reporting"
+          width="1672"
+          height="941"
+          fetchpriority="high"
+          decoding="async"
+          onerror="this.closest('.hero--wide').classList.add('hero-image-failed')"
+        >
+        <div class="hero-wide-actions" aria-label="Explore TrackEDU">
+          <a class="btn btn-green" href="#other-products">Explore TrackEDU Tools <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="btn btn-white" type="button" data-video-trigger><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> See it in a real school</button>
+        </div>
+
+
+
+      </div>
+
+      <!-- Original hero retained for phones, smaller screens and image-load failures. -->
+      <div class="hero-original-backup">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <span class="hero-kicker"><span class="dot" aria-hidden="true"></span> Move beyond spreadsheets.</span>
+            <h2 class="hero-backup-title">One platform for <em>your school.</em></h2>
+            <p class="hero-description-full">Record student incidents, track support and manage House Points and classroom tools in one place. Less admin for staff and more time for students.</p>
+            <p class="hero-description-mobile">Record school incidents and manage House Points in one place. Less admin for staff.</p>
+            <div class="hero-actions">
+              <a class="btn btn-green" href="#other-products">Explore TrackEDU Tools <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <button class="btn btn-white" type="button" data-video-trigger><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> See it in a real school</button>
+            </div>
+            <div class="hero-badges" aria-label="Pilot benefits">
+              <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 30 days free</span>
+              <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> No credit card required</span>
+              <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Setup support included</span>
+            </div>
+          </div>
+          <div class="hero-artwork">
+            <div class="hero-artwork-frame">
+              <img
+                src="https://trackedu-housepoints.web.app/trackedu-homepage-hero-square.webp?v=20261023"
+                alt="Students celebrating alongside the TrackEDU school platform"
+                width="1254"
+                height="1254"
+                decoding="async"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+        </section>
+
+    <!-- Wonde directory listing -->
+    <div style="
+      padding: 14px 20px;
+      background: #f5faf7;
+      border-bottom: 1px solid #dcebe3;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #18483c;
+    ">
+      <strong>✓ TrackEDU is listed on Wonde</strong>
+      <span style="margin: 0 8px; color: #748780;">|</span>
+      <span>School data integration available.</span>
+      <a
+        href="https://www.wonde.com/uk/application/trackedu/overview"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="
+          display: inline-block;
+          margin-left: 10px;
+          color: #08794c;
+          font-weight: 700;
+          text-decoration: underline;
+          text-underline-offset: 3px;
+        "
+      >
+        View our Wonde listing ↗
+      </a>
+    </div>
+
+    <!-- FULL-SCREEN TRACKEDU VIDEO -->
+    <section class="trackedu-feature-video" aria-label="Watch TrackEDU video">
+
+      <style>
+        .trackedu-feature-video {
+          position: relative;
+          width: 100%;
+          height: 100vh;
+          height: 100svh;
+          min-height: 350px;
+          overflow: hidden;
+          background: #000;
+        }
+
+        .trackedu-feature-video iframe {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: max(100vw, 177.78svh);
+          height: max(100svh, 56.25vw);
+          border: 0;
+          transform: translate(-50%, -50%);
+        }
+
+        /* MOBILE VIDEO FIX */
+        @media (max-width: 768px) {
+          .trackedu-feature-video {
+            height: auto;
+            min-height: 0;
+            aspect-ratio: 16 / 9;
+          }
+
+          .trackedu-feature-video iframe {
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            transform: none;
+          }
+        }
+
+        .trackedu-video-sound {
+          position: absolute;
+          z-index: 10;
+          right: 24px;
+          top: 24px;
+          bottom: auto;
+          padding: 9px 14px;
+          border: 1px solid rgba(255,255,255,.35);
+          border-radius: 50px;
+          background: rgba(0,0,0,.78);
+          color: white;
+          font-size: 12px;
+          font-weight: 700;
+          cursor: pointer;
+          backdrop-filter: blur(10px);
+          box-shadow: 0 4px 20px rgba(0,0,0,.25);
+        }
+
+        .trackedu-video-sound:hover {
+          background: #5d9d24;
+        }
+
+       @media (max-width: 600px) {
+          .trackedu-video-sound {
+            right: 15px;
+            top: 20px;
+            bottom: auto;
+            padding: 8px 12px;
+            font-size: 12px;
+          }
+        }
+      </style>
+
+      <iframe
+        id="trackeduFeatureVideo"
+        src="https://www.youtube-nocookie.com/embed/D1fsRLAlDgE?autoplay=1&mute=1&playsinline=1&controls=1&rel=0&enablejsapi=1&cc_load_policy=0"
+        title="Discover TrackEDU"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+
+      
+
+      
+
+    </section>
+    <!-- END TRACKEDU VIDEO -->
+
+
+   <section class="more-section" id="other-products" aria-labelledby="other-title">
+  <div class="wrap">
+
+    <div class="more-top">
+      <div>
+        <span class="eyebrow">Explore TrackEDU</span>
+
+        <h2 class="heading section-heading" id="other-title">
+          One platform. Tools for every school.
+        </h2>
+      </div>
+
+    </div>
+
+    <div class="more-grid">
+
+      <!-- SCHOOL INCIDENT TRACKER -->
+      <a
+        class="other-card"
+        href="https://www.trackedu.net/behavior.html"
+        aria-label="Explore TrackEDU School Incident Tracker"
+      >
+
+        <span class="other-icon">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-clipboard"/>
+          </svg>
+        </span>
+
+        <div>
+          <h3>School Incident &amp; Behaviour Tracker</h3>
+
+        <p>
+  Part of TrackEDU. Record student incidents, track behaviour
+  and manage follow-ups. Use it on its own or with House Points.
+</p>
+
+          <span class="product-choice-price">
+  Incident tracking and student behaviour support
+</span>
+
+          <span class="product-choice-note">
+            Explore Incident Tracker →
+          </span>
+        </div>
+
+        <svg class="icon other-arrow" aria-hidden="true">
+          <use href="#i-arrow"/>
+        </svg>
+
+      </a>
+
+      <!-- COMPLETE TRACKEDU PLATFORM -->
+      <a
+        class="other-card"
+        href="https://www.trackedu.net/housepoints.html"
+        aria-label="Explore TrackEDU House Points, Incident Tracker and other school tools"
+      >
+
+        <span class="other-icon">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-trophy"/>
+          </svg>
+        </span>
+
+        <div>
+          <h3>House Points, Behaviour &amp; More</h3>
+
+          <p>
+         <p>
+  Give House Points, track behaviour and incidents,
+  take attendance, manage rewards and view student reports.
+  All in one platform.
+</p>
+
+<span class="product-choice-price">
+  House Points, behaviour, attendance and more
+</span>
+
+          <span class="product-choice-note">
+            Explore All School Tools →
+          </span>
+        </div>
+
+        <svg class="icon other-arrow" aria-hidden="true">
+          <use href="#i-arrow"/>
+        </svg>
+
+      </a>
+
+    </div>
+
+    <!-- FREE TRIAL -->
+    <div class="school-bundle">
+
+      <div class="school-bundle-copy">
+
+        <span class="eyebrow">
+          Try TrackEDU
+        </span>
+
+        <h3>
+          30 days free. No card needed.
+        </h3>
+
+        <p>
+          One school account. Choose Incident Tracker,
+          House Points or both. No automatic payment.
+        </p>
+
+      </div>
+
+      <a
+        class="btn btn-green"
+        href="https://housepoint.trackedu.net/?action=create-school"
+      >
+        Create your school for free
+
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-arrow"/>
+        </svg>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+    <!-- Scrolling company and integration trust signals; duplicate track for continuous motion -->
+    <section class="trust-ribbon" aria-label="Trusted, connected and school-ready">
+      <p class="trust-heading">Trusted, Connected &amp; School-Ready</p>
+      <div class="trust-window" tabindex="0" aria-label="School-readiness and integration facts; scroll horizontally to explore">
+        <div class="trust-track">
+          <div class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span><strong>UK Registered</strong><small>Company #17216557</small></span></div>
+          <div class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>ICO Registered</strong><small>ZC146923</small></span></div>
+          <div class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span><strong>No student email required</strong><small>School-managed access</small></span></div>
+          <div class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span><strong>No Ads. Ever.</strong><small>No ad-supported student experience</small></span></div>
+          <div class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg><span><strong>Google Classroom</strong><small>Import classes and students</small></span></div>
+          <a class="trust-item"
+   href="https://www.wonde.com/uk/application/trackedu/overview"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="View TrackEDU on Wonde"
+   style="text-decoration:none;color:inherit;">
+  <svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>
+  <span>
+    <strong>Listed on Wonde ↗</strong>
+    <small>School data integration available</small>
+  </span>
+</a>
+          <div class="trust-item" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg><span><strong>UK Registered</strong><small>Company #17216557</small></span></div>
+          <div class="trust-item" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg><span><strong>ICO Registered</strong><small>ZC146923</small></span></div>
+          <div class="trust-item" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg><span><strong>No student email required</strong><small>School-managed access</small></span></div>
+          <div class="trust-item" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg><span><strong>No Ads. Ever.</strong><small>No ad-supported student experience</small></span></div>
+          <div class="trust-item" aria-hidden="true"><svg class="icon"><use href="#i-graduation"/></svg><span><strong>Google Classroom</strong><small>Import classes and students</small></span></div>
+          <div class="trust-item" aria-hidden="true">
+  <svg class="icon"><use href="#i-chart"/></svg>
+  <span>
+    <strong>Listed on Wonde</strong>
+    <small>School data integration available</small>
+  </span>
+</div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="proof" aria-label="Real school using TrackEDU">
+      <div class="wrap proof-inner">
+        <a class="proof-school" href="https://www.conwaychristianschool.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit Conway Christian School's website">
+          <img class="proof-logo" src="https://irp.cdn-website.com/65d009b3/dms3rep/multi/opt/Conway-logo-61w.png" alt="Conway Christian School logo" width="56" height="56" loading="lazy">
+          <span><span class="proof-overline">Real school · Real use</span><strong>Conway Christian School</strong><small>United States</small></span>
+        </a>
+        <div class="proof-line">
+          <span class="proof-overline">New School Partner · Jordan 🇯🇴</span>
+          <strong>Amman Baptist School</strong>
+          <span>Preparing to introduce TrackEDU to its school community.</span>
+        </div>
+        <button type="button" class="video-trigger" data-video-trigger aria-label="Watch the 1 minute 16 second Conway Christian School video">
+          <span class="video-thumb" aria-hidden="true"><i><svg class="icon"><use href="#i-play"/></svg></i></span>
+          <span>Watch the school video <small>Conway Christian School · 1:16</small></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Why TrackEDU -->
+    <section class="why-trackedu" aria-labelledby="why-trackedu-title">
+      <div class="wrap">
+
+        <div class="why-trackedu-head">
+          <span class="eyebrow">WHY TRACKEDU?</span>
+          <h2 class="heading" id="why-trackedu-title">
+            Less admin. More time for students.
+          </h2>
+          <p>
+            School days are busy. TrackEDU helps staff
+            save time, give points and keep records in one place.
+          </p>
+        </div>
+
+        <div class="why-trackedu-grid">
+
+          <article class="why-trackedu-card">
+            <div class="why-trackedu-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-clock"/>
+              </svg>
+            </div>
+            <h3>Too much to do?</h3>
+            <p>
+              Counting points and writing reports
+              can take a lot of time.
+            </p>
+          </article>
+
+          <article class="why-trackedu-card">
+            <div class="why-trackedu-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-clipboard"/>
+              </svg>
+            </div>
+            <h3>Too many steps?</h3>
+            <p>
+              Paper and lots of spreadsheets
+              can make school work hard.
+            </p>
+          </article>
+
+          <article class="why-trackedu-card solution">
+            <div class="why-trackedu-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-check"/>
+              </svg>
+            </div>
+            <h3>Meet TrackEDU.</h3>
+            <p>
+              Keep incident reports, House Points
+              and rewards in one place.
+            </p>
+          </article>
+
+        </div>
+
+        <p class="why-trackedu-founder">
+          Built by a teacher, for schools.
+        </p>
+
+      </div>
+    </section>
+
+
+    
+
+    <!-- Illustrative before and after comparisons -->
+    <section class="before-after-section" aria-labelledby="before-after-title">
+      <div class="wrap">
+        <div class="before-after-heading">
+          <span class="eyebrow">See the difference</span>
+          <h2 class="heading section-heading" id="before-after-title">
+            From manual tracking to a more connected school.
+          </h2>
+          <p class="section-lead">
+            See how TrackEDU can help staff record incidents and give House Points.
+            Less paperwork. More time for students.
+          </p>
+        </div>
+
+        <div class="before-after-switch" role="tablist" aria-label="Compare TrackEDU workflows">
+          <button
+            type="button"
+            class="before-after-tab active"
+            id="before-after-houses-tab"
+            role="tab"
+            aria-controls="before-after-houses"
+            aria-selected="true"
+            tabindex="0"
+            data-before-after-tab="houses"
+          >
+            House Points
+          </button>
+          <button
+            type="button"
+            class="before-after-tab"
+            id="before-after-incidents-tab"
+            role="tab"
+            aria-controls="before-after-incidents"
+            aria-selected="false"
+            tabindex="-1"
+            data-before-after-tab="incidents"
+          >
+            Incidents &amp; Support
+          </button>
+        </div>
+
+        <div
+          class="before-after-panel"
+          id="before-after-houses"
+          role="tabpanel"
+          aria-labelledby="before-after-houses-tab"
+        >
+          <a
+            class="before-after-image-link"
+            href="https://trackedu-housepoints.web.app/trackedu-before-after-house-points.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View full-size House Points before and after comparison"
+          >
+            <img
+              src="https://trackedu-housepoints.web.app/trackedu-before-after-house-points.webp"
+              alt="Before: a teacher manually records House Points on a whiteboard while students appear disengaged. After: students engage with a digital House leaderboard and Student Portal."
+              width="1774"
+              height="887"
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+          <p>House Points: stop counting by hand. See House scores in one place.</p>
+        </div>
+
+        <div
+          class="before-after-panel"
+          id="before-after-incidents"
+          role="tabpanel"
+          aria-labelledby="before-after-incidents-tab"
+          hidden
+        >
+          <a
+            class="before-after-image-link"
+            href="https://trackedu-housepoints.web.app/trackedu-before-after-incidents.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View full-size Incidents and Support before and after comparison"
+          >
+            <img
+              src="https://trackedu-housepoints.web.app/trackedu-before-after-incidents.webp"
+              alt="Before: a teacher manages behaviour incident spreadsheets and paperwork. After: the teacher uses a TrackEDU-style student profile to review incidents, patterns and follow-up actions."
+              width="1774"
+              height="887"
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+          <p>Incidents &amp; Support: keep reports and next steps in one place.</p>
+        </div>
+
+        <p class="before-after-note">
+          Illustrative comparisons. Example screens and figures are for demonstration only.
+          Select an image to view it at full size.
+        </p>
+      </div>
+    </section>
+
+    
+
+
+
+    <!-- 2026-27 TrackEDU School Launch Programme -->
+    <section class="launch-band" aria-labelledby="launch-offer-heading">
+      <div class="wrap launch-inner">
+        <div>
+          <div class="launch-eyebrow">2026–27 School Launch Offer</div>
+
+          <h2 id="launch-offer-heading">
+            30 days free. Extend until July.
+          </h2>
+
+          <p class="launch-copy-desktop">
+            <strong>No credit card. No commitment.</strong>
+           Eligible schools can apply to extend their free pilot until
+<strong>31 July 2027</strong>.
+Extended access is subject to approval and offer terms.
+          </p>
+
+          <p class="launch-copy-mobile">
+            <strong>No credit card. No commitment.</strong>
+            Eligible schools can apply for free access until
+<strong>31 July 2027.</strong>
+          </p>
+
+          <p class="launch-eligibility launch-eligibility-desktop">
+            Priority for UK and US schools. Other countries welcome to apply.
+            Extended free access requires approval.
+          </p>
+
+          <p class="launch-eligibility launch-eligibility-mobile">
+            UK &amp; US priority. Other schools welcome. Terms apply.
+          </p>
+
+          <details class="launch-details">
+            <summary>View offer details &amp; terms</summary>
+            <div class="launch-details-content">
+              <p>
+                All schools can start with a free 30-day trial.
+                Eligible schools may apply to extend their free pilot
+                until 31 July 2027. Extended access is subject to
+                eligibility, approval and applicable terms.
+              </p>
+             <p>
+  When free access ends, schools can choose whether
+  to continue with a paid annual licence.
+  There is no obligation to subscribe.
+</p>
+              <p>
+                No credit card or commitment is required for the free trial.
+                Free access does not automatically convert into a paid
+                subscription. There is no obligation to subscribe.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <div class="launch-actions">
+          <a
+            class="btn btn-green"
+            href="https://housepoint.trackedu.net/?action=create-school"
+          >
+            Start your free 30-day trial
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-arrow"/>
+            </svg>
+          </a>
+
+          <a
+            class="btn btn-outline"
+            href="mailto:hello@trackedu.net?subject=TrackEDU%202026-27%20Extended%20School%20Pilot"
+          >
+            Apply for extended free access
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Trust strip moved above the school launch offer -->
+
+
+
+    <section class="section flagship-section" id="house-points" aria-labelledby="product-title">
+      <div class="wrap flagship-grid">
+
+        <div class="flagship-copy">
+          <span class="eyebrow">
+            <svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>
+            Explore our flagship platform
+          </span>
+
+          <h2 class="heading section-heading" id="product-title">
+            Discover what TrackEDU can do for your school.
+          </h2>
+
+          <p class="section-lead">
+            Record incidents. Give House Points and rewards. See what is going on
+            at your school. Try the preview below.
+          </p>
+
+          <a class="btn btn-green" href="https://www.trackedu.net/housepoints.html" target="_blank" rel="noopener noreferrer">
+            Explore the TrackEDU School Suite
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+
+        <div class="flagship-preview">
+          <div class="hero-visual">
+            <div class="app-display" aria-label="Illustrative interactive TrackEDU school overview">
+              <div class="app-top"><span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>TrackEDU · School overview</span></div>
+              <div class="app-body">
+                <div class="app-side" aria-hidden="true">
+                  <div class="app-side-logo"><svg class="icon"><use href="#i-trophy"/></svg></div>
+                  <div class="app-side-item active"><svg class="icon"><use href="#i-chart"/></svg></div>
+                  <div class="app-side-item"><svg class="icon"><use href="#i-users"/></svg></div>
+                  <div class="app-side-item"><svg class="icon"><use href="#i-trophy"/></svg></div>
+                  <div class="app-side-item"><svg class="icon"><use href="#i-gift"/></svg></div>
+                  <div class="app-side-item"><svg class="icon"><use href="#i-clipboard"/></svg></div>
+                </div>
+                <div class="app-main">
+                  <div class="app-main-head">
+                    <div>
+                      <span class="app-overline">Whole-school overview</span>
+                      <h2>Welcome to TrackEDU</h2>
+                    </div>
+                  </div>
+
+                  <div class="app-preview-tabs" role="tablist" aria-label="Explore TrackEDU features">
+                    <button class="app-preview-tab active" type="button" role="tab" id="preview-tab-houses" aria-controls="preview-houses" aria-selected="true" tabindex="0" data-preview-tab="houses">House Points</button>
+                    <button class="app-preview-tab" type="button" role="tab" id="preview-tab-store" aria-controls="preview-store" aria-selected="false" tabindex="-1" data-preview-tab="store">School Store</button>
+                    <button class="app-preview-tab" type="button" role="tab" id="preview-tab-incidents" aria-controls="preview-incidents" aria-selected="false" tabindex="-1" data-preview-tab="incidents">Incidents</button>
+                  </div>
+
+                  <div id="preview-houses" class="app-preview-panel" role="tabpanel" aria-labelledby="preview-tab-houses">
+                    <div class="app-stats">
+                      <div class="app-stat"><small>House points awarded</small><strong>4,860</strong></div>
+                      <div class="app-stat"><small>Recognitions</small><strong>312</strong></div>
+                      <div class="app-stat"><small>Active Houses</small><strong>4</strong></div>
+                    </div>
+                    <div class="app-lower">
+                      <div class="app-pane">
+                        <h3>House standings</h3>
+                        <div class="house-row" style="--house:#3e9bdf"><i class="house-dot"></i><span>Blue House</span><strong>1,420</strong></div><div class="house-track" style="--house:#3e9bdf;--bar:95%"><i></i></div>
+                        <div class="house-row" style="--house:#76b94f"><i class="house-dot"></i><span>Green House</span><strong>1,285</strong></div><div class="house-track" style="--house:#76b94f;--bar:86%"><i></i></div>
+                        <div class="house-row" style="--house:#eb7469"><i class="house-dot"></i><span>Red House</span><strong>1,160</strong></div><div class="house-track" style="--house:#eb7469;--bar:77%"><i></i></div>
+                        <div class="house-row" style="--house:#edbc47"><i class="house-dot"></i><span>Yellow House</span><strong>995</strong></div><div class="house-track" style="--house:#edbc47;--bar:66%"><i></i></div>
+                      </div>
+                      <div class="app-pane">
+                        <h3>Connected school tools</h3>
+                        <div class="activity-item"><span class="activity-icon"><svg class="icon"><use href="#i-star"/></svg></span><span>Student recognition</span></div>
+                        <div class="activity-item"><span class="activity-icon blue"><svg class="icon"><use href="#i-clipboard"/></svg></span><span>Incidents &amp; Support</span></div>
+                        <div class="activity-item"><span class="activity-icon gold"><svg class="icon"><use href="#i-gift"/></svg></span><span>School Store rewards</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="preview-store" class="app-preview-panel" role="tabpanel" aria-labelledby="preview-tab-store" hidden>
+                    <div class="app-stats">
+                      <div class="app-stat"><small>Rewards available</small><strong>18</strong></div>
+                      <div class="app-stat"><small>Ready to collect</small><strong>6</strong></div>
+                      <div class="app-stat"><small>Rewards collected</small><strong>42</strong></div>
+                    </div>
+                    <div class="app-lower">
+                      <div class="app-pane">
+                        <h3>School Store rewards</h3>
+                        <div class="activity-item"><span class="activity-icon gold"><svg class="icon"><use href="#i-gift"/></svg></span><span>Extra playtime</span></div>
+                        <div class="activity-item"><span class="activity-icon"><svg class="icon"><use href="#i-star"/></svg></span><span>Recognition certificate</span></div>
+                        <div class="activity-item"><span class="activity-icon blue"><svg class="icon"><use href="#i-trophy"/></svg></span><span>Special school privilege</span></div>
+                      </div>
+                      <div class="app-pane">
+                        <h3>Reward workflow</h3>
+                        <div class="activity-item">1. Student requests reward</div>
+                        <div class="activity-item">2. Staff review request</div>
+                        <div class="activity-item">3. Reward collected</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="preview-incidents" class="app-preview-panel" role="tabpanel" aria-labelledby="preview-tab-incidents" hidden>
+                    <div class="app-stats">
+                      <div class="app-stat"><small>Incidents recorded</small><strong>24</strong></div>
+                      <div class="app-stat"><small>Under review</small><strong>5</strong></div>
+                      <div class="app-stat"><small>Resolved</small><strong>19</strong></div>
+                    </div>
+                    <div class="app-lower">
+                      <div class="app-pane">
+                        <h3>Behaviour &amp; incidents</h3>
+                        <div class="activity-item"><span class="activity-icon blue"><svg class="icon"><use href="#i-clipboard"/></svg></span><span>Record an incident</span></div>
+                        <div class="activity-item"><span class="activity-icon"><svg class="icon"><use href="#i-users"/></svg></span><span>Review student records</span></div>
+                        <div class="activity-item"><span class="activity-icon gold"><svg class="icon"><use href="#i-chart"/></svg></span><span>Monitor behaviour trends</span></div>
+                      </div>
+                      <div class="app-pane">
+                        <h3>School oversight</h3>
+                        <div class="activity-item">Centralised records</div>
+                        <div class="activity-item">Staff visibility</div>
+                        <div class="activity-item">Follow-up tracking</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+
+    <section class="compare-section" aria-labelledby="compare-heading">
+      <div class="wrap">
+        <details class="compare-details">
+          <summary>
+            <span>
+              <strong class="compare-summary-title" id="compare-heading">Comparing school House Points trackers?</strong>
+              <span class="compare-summary-copy">See how TrackEDU and other popular approaches serve different school needs.</span>
+            </span>
+            <span class="compare-toggle" aria-hidden="true">Compare options</span>
+          </summary>
+          <div class="compare-body">
+            <p>Some House Points tools focus on a simple classroom leaderboard. Others support a school-wide House system, recognition, rewards or behaviour workflows. Choose the features your school actually needs.</p>
+            <div class="compare-grid">
+              <article class="compare-card featured">
+                <h3>TrackEDU House Points</h3>
+                <p>A connected whole-school platform for House standings, recognition, student progress, School Store rewards, incidents and leadership reporting.</p>
+                <a href="https://www.trackedu.net/housepoints.html">Explore TrackEDU</a>
+              </article>
+              <article class="compare-card">
+                <h3>LiveSchool</h3>
+                <p>Whole-school positive behaviour, House Points and student rewards, with tools for staff and administrators.</p>
+                <a href="https://whyliveschool.com/" target="_blank" rel="noopener noreferrer">Visit LiveSchool</a>
+              </article>
+              <article class="compare-card">
+                <h3>RCA House App</h3>
+                <p>A House Points app associated with the Ron Clark Academy House System, including staff point awards and parent visibility.</p>
+                <a href="https://rcahousesystem.com/house-app/" target="_blank" rel="noopener noreferrer">Visit RCA House App</a>
+              </article>
+              <article class="compare-card">
+                <h3>Leaderboarded</h3>
+                <p>A browser-based classroom leaderboard for displaying live points and team standings, without requiring student accounts.</p>
+                <a href="https://leaderboarded.com/" target="_blank" rel="noopener noreferrer">Visit Leaderboarded</a>
+              </article>
+              <article class="compare-card">
+                <h3>Sage Teachers</h3>
+                <p>A free classroom points board with student mascot cards, tap-to-award points and no pupil accounts.</p>
+                <a href="https://sageteachers.com/house-points" target="_blank" rel="noopener noreferrer">Visit Sage Teachers</a>
+              </article>
+              <article class="compare-card">
+                <h3>Scorekeeper</h3>
+                <p>A browser-based House Points scoreboard for tracking team totals and displaying classroom standings.</p>
+                <a href="https://www.scorekeeper.co/house-points-tracker" target="_blank" rel="noopener noreferrer">Visit Scorekeeper</a>
+              </article>
+            </div>
+            <p class="compare-note">Descriptions summarise publicly available product information as of October 2026. Features and plans may change. TrackEDU is independent of the other platforms named here.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="https://www.trackedu.net/" class="brand" aria-label="TrackEDU home"><img src="https://trackedu.github.io/common-assets/trackedulogono.png" alt="" width="37" height="37" loading="lazy"><span>Track<span>EDU</span></span></a>
+          <p>TrackEDU helps schools record student incidents and manage House Points, rewards, attendance and classroom tools. Start with what your school needs.</p>
+        </div>
+        <nav class="footer-col" aria-label="Products"><h3>School software</h3>
+          <a href="https://www.trackedu.net/behavior.html" target="_blank" rel="noopener noreferrer">Incident Tracker</a>
+          <a href="https://www.trackedu.net/housepoints.html">House Points, Incident Tracker &amp; More</a>
+          <a href="#house-points">See all school tools</a>
+        </nav>
+        <nav class="footer-col" aria-label="Resources"><h3>Explore &amp; learn</h3>
+          <a href="https://www.trackedu.net/resources.html">School resources</a>
+          <a href="https://www.trackedu.net/best-school-rewards-system-international-schools.html">House Points for international schools</a>
+          <a href="https://www.trackedu.net/house-points-software-vs-manual-house-points.html">Digital vs manual House Points</a>
+          <a href="https://www.trackedu.net/help-center.html">Help &amp; support</a>
+        </nav>
+        <nav class="footer-col" aria-label="Company"><h3>TrackEDU</h3>
+          <a href="https://cal.com/trackedu-a9dbpy/30min" target="_blank" rel="noopener noreferrer">Book a demo</a>
+          <a href="https://www.trackedu.net/dpa.html">Data Processing Agreement</a>
+          <a href="https://www.trackedu.net/privacy.html">Privacy policy</a>
+          <a href="https://www.trackedu.net/terms.html">Terms of use</a>
+          <a href="https://www.linkedin.com/company/trackedu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </nav>
+      </div>
+      <div class="footer-legal">
+        <p><strong>TrackEDU Ltd</strong> · Registered in England and Wales · Company No. 17216557<br>Registered office: 128 City Road, London, EC1V 2NX, United Kingdom · ICO Registration: ZC146923</p>
+        <p>© 2026 TrackEDU Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Demo pre-booking experience, consistent with House Points page -->
+  <dialog class="demo-dialog" id="book-demo" aria-labelledby="demo-title">
+    <div class="demo-shell">
+      <div class="demo-head">
+        <div><div class="demo-eyebrow">Before you book</div><h2 id="demo-title">Book a TrackEDU demo</h2></div>
+        <button type="button" class="demo-close" data-demo-close aria-label="Close demo information"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <p style="margin:0 0 10px;color:#597187;font-size:14px;line-height:1.6;">
+        See TrackEDU in action and ask about the features, setup and pricing that matter to your school.
+      </p>
+      <p style="margin:0 0 20px;color:#526e82;font-size:12px;font-weight:800;">
+        ✓ For school leaders and authorised staff only.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px 18px;margin-bottom:22px;color:#17324a;font-size:13px;font-weight:700;">
+        <span>✓ 30-minute live demo</span>
+        <span>✓ Guided platform walkthrough</span>
+        <span>✓ Ask your questions</span>
+      </div>
+      <div class="demo-actions">
+        <a class="btn btn-green" href="https://cal.com/trackedu-a9dbpy/30min" target="_blank" rel="noopener noreferrer">Continue to booking <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <button type="button" class="btn btn-outline" data-demo-close>Not ready yet</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:18px;font-size:12px;font-weight:700;color:#3971a3;">
+        <a href="https://www.trackedu.net/dpa.html" target="_blank" rel="noopener noreferrer">Data &amp; Privacy ↗</a>
+        <a href="https://drive.google.com/file/d/1WB33PEYY0Gc5emDOIpS5hPpK4sGh8s-v/view?usp=sharing" target="_blank" rel="noopener noreferrer">School Overview ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="video-dialog" id="conwayVideoDialog" aria-labelledby="video-title">
+    <div class="video-dialog-head"><span id="video-title">TrackEDU at Conway Christian School</span><button type="button" id="closeVideo" aria-label="Close video"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div class="video-frame" id="videoFrame"><iframe title="TrackEDU House Points in action at Conway Christian School" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  </dialog>
+  <script>
+    (() => {
+      const menuButton = document.getElementById('menuButton');
+      const mobileNav = document.getElementById('mobileNav');
+      const setMenuOpen = (open) => {
+        mobileNav.classList.toggle('open', open);
+        mobileNav.setAttribute('aria-hidden', String(!open));
+        mobileNav.inert = !open;
+        menuButton.setAttribute('aria-expanded', String(open));
+        document.body.classList.toggle('mobile-menu-open', open);
+        menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+        menuButton.innerHTML = open
+          ? '<svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>'
+          : '<svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>';
+      };
+      menuButton.addEventListener('click', () => setMenuOpen(!mobileNav.classList.contains('open')));
+      mobileNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenuOpen(false)));
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && mobileNav.classList.contains('open')) {
+          setMenuOpen(false);
+          menuButton.focus();
+        }
+      });
+      window.addEventListener('resize', () => { if (window.innerWidth > 900) setMenuOpen(false); });
+
+      // Interactive TrackEDU hero preview
+      const previewTabs = Array.from(document.querySelectorAll('[data-preview-tab]'));
+      const previewPanels = document.querySelectorAll('.app-preview-panel');
+
+      function activatePreview(tab, moveFocus = false) {
+        if (!tab) return;
+
+        const selected = tab.dataset.previewTab;
+
+        previewTabs.forEach((button) => {
+          const active = button === tab;
+          button.classList.toggle('active', active);
+          button.setAttribute('aria-selected', String(active));
+          button.tabIndex = active ? 0 : -1;
+        });
+
+        previewPanels.forEach((panel) => {
+          panel.hidden = panel.id !== 'preview-' + selected;
+        });
+
+        if (moveFocus) tab.focus();
+      }
+
+      previewTabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activatePreview(tab));
+
+        tab.addEventListener('keydown', (event) => {
+          let nextIndex = index;
+
+          if (event.key === 'ArrowRight') {
+            nextIndex = (index + 1) % previewTabs.length;
+          } else if (event.key === 'ArrowLeft') {
+            nextIndex = (index - 1 + previewTabs.length) % previewTabs.length;
+          } else if (event.key === 'Home') {
+            nextIndex = 0;
+          } else if (event.key === 'End') {
+            nextIndex = previewTabs.length - 1;
+          } else {
+            return;
+          }
+
+          event.preventDefault();
+          activatePreview(previewTabs[nextIndex], true);
+        });
+      });
+
+      // Before and after comparison tabs
+      const comparisonTabs = Array.from(
+        document.querySelectorAll('[data-before-after-tab]')
+      );
+
+      const comparisonPanels = Array.from(
+        document.querySelectorAll('.before-after-panel')
+      );
+
+      function activateComparison(tab, moveFocus = false) {
+        if (!tab) return;
+
+        const selected = tab.dataset.beforeAfterTab;
+
+        comparisonTabs.forEach((button) => {
+          const active = button === tab;
+          button.classList.toggle('active', active);
+          button.setAttribute('aria-selected', String(active));
+          button.tabIndex = active ? 0 : -1;
+        });
+
+        comparisonPanels.forEach((panel) => {
+          panel.hidden = panel.id !== 'before-after-' + selected;
+        });
+
+        if (moveFocus) tab.focus();
+      }
+
+      comparisonTabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateComparison(tab));
+
+        tab.addEventListener('keydown', (event) => {
+          let nextIndex = index;
+
+          if (event.key === 'ArrowRight') {
+            nextIndex = (index + 1) % comparisonTabs.length;
+          } else if (event.key === 'ArrowLeft') {
+            nextIndex = (index - 1 + comparisonTabs.length) % comparisonTabs.length;
+          } else if (event.key === 'Home') {
+            nextIndex = 0;
+          } else if (event.key === 'End') {
+            nextIndex = comparisonTabs.length - 1;
+          } else {
+            return;
+          }
+
+          event.preventDefault();
+          activateComparison(comparisonTabs[nextIndex], true);
+        });
+      });
+
+      const demoDialog = document.getElementById('book-demo');
+      document.querySelectorAll('[data-demo-trigger]').forEach((link) => link.addEventListener('click', (event) => {
+        event.preventDefault();
+        if (!demoDialog.open) demoDialog.showModal();
+      }));
+      document.querySelectorAll('[data-demo-close]').forEach((button) => button.addEventListener('click', () => demoDialog.close()));
+      demoDialog.addEventListener('click', (event) => { if (event.target === demoDialog) demoDialog.close(); });
+
+      const dialog = document.getElementById('conwayVideoDialog');
+      const frame = dialog.querySelector('iframe');
+      const close = () => {
+        if (dialog.open) dialog.close();
+        frame.removeAttribute('src');
+      };
+      document.querySelectorAll('[data-video-trigger]').forEach((button) => {
+        button.addEventListener('click', () => {
+          frame.src = 'https://www.youtube-nocookie.com/embed/Jo3HvL2D2wY?autoplay=1&rel=0&playsinline=1';
+          if (!dialog.open) dialog.showModal();
+        });
+      });
+      document.getElementById('closeVideo').addEventListener('click', close);
+      dialog.addEventListener('click', (event) => { if (event.target === dialog) close(); });
+      dialog.addEventListener('close', () => frame.removeAttribute('src'));
+    })();
+  </script>
+
+  <!-- TrackEDU AI School Sales Assistant -->
+  <script defer src="https://trackedu-sales-agent.web.app/widget.js"></script>
+<script>
+function openSchoolSection(){
+  const id=location.hash.slice(1);
+  const preview=id.match(/^preview-(?:tab-)?(houses|store|incidents)$/);
+  const comparison=id.match(/^before-after-(houses|incidents)(?:-tab)?$/);
+  if(preview)document.getElementById('preview-tab-'+preview[1]).click();
+  if(comparison)document.getElementById('before-after-'+comparison[1]+'-tab').click();
+  if(preview||comparison)document.getElementById(id).scrollIntoView();
+  if(id==='book-demo')document.getElementById(id).showModal();
+}
+openSchoolSection();
+window.addEventListener('hashchange',openSchoolSection);
+</script>
+</body>
+</html>
