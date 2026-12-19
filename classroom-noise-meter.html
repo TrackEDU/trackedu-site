@@ -231,6 +231,124 @@
       gap: 12px;
     }
 
+    /* @Note Google Play CTA Pill (Main Header & Settings Modal Header) */
+    .atnote-header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px 6px 8px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1.5px solid #FFD000;
+      border-radius: 999px;
+      color: #ffffff;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 0 16px rgba(255, 208, 0, 0.18);
+      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .atnote-header-cta:hover {
+      background: rgba(255, 208, 0, 0.14);
+      box-shadow: 0 0 22px rgba(255, 208, 0, 0.34);
+      transform: translateY(-1px);
+    }
+
+    .atnote-badge-icon,
+    .atnote-badge-img {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      flex-shrink: 0;
+    }
+
+    .atnote-badge-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #FFD000;
+      color: #111111;
+      font-weight: 900;
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    .atnote-badge-img {
+      object-fit: cover;
+      display: block;
+    }
+
+    .atnote-brand-name {
+      font-size: 13px;
+      font-weight: 900;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .atnote-cta-divider {
+      width: 1px;
+      height: 16px;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .play-store-svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .atnote-play-label {
+      font-size: 13px;
+      font-weight: 800;
+      color: #f8fafc;
+    }
+
+    .settings-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 600px) {
+      .atnote-header-cta {
+        padding: 5px 10px 5px 6px;
+        gap: 6px;
+      }
+
+      .atnote-play-prefix {
+        display: none;
+      }
+
+      .atnote-brand-name,
+      .atnote-play-label {
+        font-size: 12px;
+      }
+
+      .settings-modal-header {
+        padding: 16px;
+        gap: 8px;
+      }
+
+      .settings-modal-header h2 {
+        font-size: 1.15rem;
+      }
+
+      .settings-modal-header h2 i {
+        margin-right: 6px;
+      }
+
+      .settings-header-actions {
+        gap: 8px;
+      }
+
+      .close-settings-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 22px;
+      }
+    }
+
     .logo-area {
       display: flex;
       align-items: center;
@@ -648,7 +766,7 @@
     /* Desktop only spacing adjustments */
     @media (min-width: 901px) {
       .controls-area {
-        margin-top: 60px;
+        margin-top: 24px;
       }
       .character-area {
         margin-top: 20px;
@@ -2351,7 +2469,7 @@
       font-weight: 900;
     }
 
-    /* Class Board promotion inside the control panel */
+    /* Promo card inside the control panel */
     .classboard-panel-promo {
       display: flex;
       flex-direction: column;
@@ -2360,14 +2478,14 @@
       gap: 8px;
       margin-top: 12px;
       padding: 14px 12px;
-      border: 1px solid rgba(135, 194, 50, 0.25);
+      border: 1px solid rgba(255, 208, 0, 0.34);
       border-radius: 14px;
-      background: rgba(135, 194, 50, 0.07);
+      background: rgba(255, 208, 0, 0.08);
       text-align: center;
     }
 
     .classboard-panel-title {
-      color: #bbf7d0;
+      color: #FFD000;
       font-size: 15px;
       font-weight: 800;
       line-height: 1.25;
@@ -2386,8 +2504,8 @@
       justify-content: center;
       margin-top: 5px;
       padding: 8px 18px;
-      background: #fbbf24;
-      color: #172b20;
+      background: #FFD000;
+      color: #111111;
       border-radius: 999px;
       font-size: 12px;
       font-weight: 800;
@@ -2396,8 +2514,8 @@
     }
 
     .classboard-panel-link:hover {
-      background: #fde68a;
-      color: #172b20;
+      background: #fde047;
+      color: #111111;
       text-decoration: none;
     }
 
@@ -3441,12 +3559,24 @@
       </div>
 
       <div class="header-right">
-        <div class="footer-link">
-          <a href="https://trackedu.net" target="_blank" class="trackedu-wordmark">
-            <img src="https://trackedu.github.io/common-assets/teacherappnewlogo.png" alt="TrackEDU Logo" class="trackedu-logo-icon">
-            <span class="track-word">Track</span><span class="edu-word">EDU</span>
-          </a>
-        </div>
+        <a href="https://play.google.com/store/apps/details?id=net.trackedu.atnote.foundation&amp;referrer=utm_source%3Dnoise_meter%26utm_medium%3Dreferral%26utm_campaign%3Datnote_promo%26utm_content%3Dheader_play"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="atnote-header-cta"
+           aria-label="Get @Note free on Google Play">
+          <!-- Swap span below for <img src="https://trackedu.github.io/common-assets/atnote-icon.png" alt="" class="atnote-badge-img"> once uploaded -->
+          <span class="atnote-badge-icon" aria-hidden="true">@</span>
+          <span class="atnote-brand-name">@Note</span>
+          <span class="atnote-cta-divider" aria-hidden="true"></span>
+          <svg class="play-store-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon fill="#4285F4" points="3.2,2.1 14.2,12 3.2,21.9"/>
+            <polygon fill="#34A853" points="3.2,2.1 17.44,10.02 14.2,12"/>
+            <polygon fill="#EA4335" points="3.2,21.9 14.2,12 17.44,13.98"/>
+            <polygon fill="#FBBC04" points="14.2,12 17.44,10.02 21,12 17.44,13.98"/>
+          </svg>
+          <span class="atnote-play-label"><span class="atnote-play-prefix">Get on </span>Google Play</span>
+        </a>
+
         <button class="settings-trigger" id="settingsTriggerBtn" aria-label="Open settings">
           <i class="fas fa-cog"></i>
         </button>
@@ -3555,43 +3685,30 @@
             <i class="fas fa-microphone-alt"></i> Ready to start. Click Start and allow microphone.
           </div>
 
-          <div class="seo-mini-copy classboard-panel-promo" style="padding:12px;gap:8px;margin-top:8px;">
-            <div style="font-size:16px;font-weight:900;color:#bbf7d0;line-height:1.25;">
-              Love the Noise Meter?
+          <div class="seo-mini-copy classboard-panel-promo" style="padding:12px;gap:8px;margin-top:10px;border:1px solid rgba(255,208,0,0.34);background:rgba(255,208,0,0.08);border-radius:14px;">
+            <div style="display:flex;align-items:center;gap:10px;width:100%;text-align:left;">
+              <!-- Swap span below for <img src="https://trackedu.github.io/common-assets/atnote-icon.png" alt="" style="width:36px;height:36px;border-radius:10px;object-fit:cover;flex-shrink:0;"> once uploaded -->
+              <span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#FFD000;color:#111111;font-weight:900;font-size:20px;flex-shrink:0;">@</span>
+              <div>
+                <div style="font-size:15px;font-weight:900;color:#FFD000;line-height:1.2;">
+                  Notes as fast as texting.
+                </div>
+                <div style="font-size:12px;font-weight:600;color:#e2e8f0;line-height:1.35;margin-top:2px;">
+                  Lists, shared checklists, reminders &amp; calculations — works offline.
+                </div>
+              </div>
             </div>
 
-            <div style="font-size:12px;font-weight:600;color:#e2e8f0;line-height:1.4;margin-bottom:4px;">
-              Use it with 30+ teaching tools in one place.
-            </div>
-
-            <div id="classboardPromoTools" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;">
-              <a href="https://dailyteachertools.com/classroom-board.html?tool=noise&amp;utm_source=noise_meter&amp;utm_medium=referral&amp;utm_campaign=teacher_tools&amp;utm_content=noise_meter"
-                 target="_blank" rel="noopener noreferrer"
-                 style="background:linear-gradient(180deg,#f0fdf4,#dcfce7);border:1px solid #87c232;border-radius:9px;padding:6px 4px;color:#17351f;text-decoration:none;font-size:12px;font-weight:800;line-height:1.35;display:flex;flex-direction:column;align-items:center;gap:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.45);">
-                <i class="fas fa-volume-up" style="font-size:18px;color:#4d7c0f;"></i>
-                Noise Meter
-              </a>
-
-              <a href="https://dailyteachertools.com/classroom-board.html?tool=picker&amp;utm_source=noise_meter&amp;utm_medium=referral&amp;utm_campaign=teacher_tools&amp;utm_content=student_picker"
-                 target="_blank" rel="noopener noreferrer"
-                 style="background:linear-gradient(180deg,#f0fdf4,#dcfce7);border:1px solid #87c232;border-radius:9px;padding:6px 4px;color:#17351f;text-decoration:none;font-size:12px;font-weight:800;line-height:1.35;display:flex;flex-direction:column;align-items:center;gap:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.45);">
-                <i class="fas fa-bullseye" style="font-size:18px;color:#4d7c0f;"></i>
-                Pick students
-              </a>
-
-              <a href="https://dailyteachertools.com/classroom-board.html?tool=timer&amp;utm_source=noise_meter&amp;utm_medium=referral&amp;utm_campaign=teacher_tools&amp;utm_content=class_timer"
-                 target="_blank" rel="noopener noreferrer"
-                 style="background:linear-gradient(180deg,#f0fdf4,#dcfce7);border:1px solid #87c232;border-radius:9px;padding:6px 4px;color:#17351f;text-decoration:none;font-size:12px;font-weight:800;line-height:1.35;display:flex;flex-direction:column;align-items:center;gap:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.45);">
-                <i class="fas fa-stopwatch" style="font-size:18px;color:#4d7c0f;"></i>
-                set timers
-              </a>
-            </div>
-
-            <a href="https://dailyteachertools.com/login.html?mode=signup&amp;returnTo=classroom-board.html%3Ftool%3Dnoise&amp;utm_source=noise_meter&amp;utm_medium=referral&amp;utm_campaign=teacher_tools&amp;utm_content=create_account"
+            <a href="https://play.google.com/store/apps/details?id=net.trackedu.atnote.foundation&amp;referrer=utm_source%3Dnoise_meter%26utm_medium%3Dreferral%26utm_campaign%3Datnote_promo%26utm_content%3Dcontrol_panel"
                target="_blank" rel="noopener noreferrer"
-               style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;background:#fbbf24;color:#172b20;border-radius:999px;padding:11px 8px;margin-top:3px;font-size:13px;font-weight:900;text-decoration:none;line-height:1.3;">
-              <i class="fas fa-user-plus"></i>
-              Create a free teacher account
+               style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;background:#FFD000;color:#111111;border-radius:999px;padding:10px 14px;margin-top:2px;font-size:13px;font-weight:900;text-decoration:none;line-height:1.2;">
+              <svg class="play-store-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon fill="#4285F4" points="3.2,2.1 14.2,12 3.2,21.9"/>
+                <polygon fill="#34A853" points="3.2,2.1 17.44,10.02 14.2,12"/>
+                <polygon fill="#EA4335" points="3.2,21.9 14.2,12 17.44,13.98"/>
+                <polygon fill="#FBBC04" points="14.2,12 17.44,10.02 21,12 17.44,13.98"/>
+              </svg>
+              Get @Note Free on Google Play
             </a>
           </div>
 
@@ -3654,7 +3771,26 @@
       <div class="settings-modal" onclick="event.stopPropagation()">
         <div class="settings-modal-header">
           <h2><i class="fas fa-sliders-h"></i> Class Settings</h2>
-          <button class="close-settings-btn" id="closeSettingsBtn">&times;</button>
+          <div class="settings-header-actions">
+            <a href="https://play.google.com/store/apps/details?id=net.trackedu.atnote.foundation&amp;referrer=utm_source%3Dnoise_meter%26utm_medium%3Dreferral%26utm_campaign%3Datnote_promo%26utm_content%3Dsettings_header"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="atnote-header-cta"
+               aria-label="Get @Note free on Google Play">
+              <!-- Swap span below for <img src="https://trackedu.github.io/common-assets/atnote-icon.png" alt="" class="atnote-badge-img"> once uploaded -->
+              <span class="atnote-badge-icon" aria-hidden="true">@</span>
+              <span class="atnote-brand-name">@Note</span>
+              <span class="atnote-cta-divider" aria-hidden="true"></span>
+              <svg class="play-store-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon fill="#4285F4" points="3.2,2.1 14.2,12 3.2,21.9"/>
+                <polygon fill="#34A853" points="3.2,2.1 17.44,10.02 14.2,12"/>
+                <polygon fill="#EA4335" points="3.2,21.9 14.2,12 17.44,13.98"/>
+                <polygon fill="#FBBC04" points="14.2,12 17.44,10.02 21,12 17.44,13.98"/>
+              </svg>
+              <span class="atnote-play-label"><span class="atnote-play-prefix">Get on </span>Google Play</span>
+            </a>
+            <button class="close-settings-btn" id="closeSettingsBtn">&times;</button>
+          </div>
         </div>
         
         <div class="settings-modal-body">
@@ -4143,7 +4279,7 @@
       stateMascot.classList.add('expanded-size');
       stateMascot.classList.remove('normal-size');
       
-      // Hide SEO text and install button when monitoring starts
+      // Hide promo card and install button when monitoring starts
       const seoCopy = document.querySelector('.seo-mini-copy');
       if (seoCopy) {
         seoCopy.style.display = 'none';
@@ -4182,7 +4318,7 @@
       stateMascot.classList.add('normal-size');
       stateMascot.classList.remove('expanded-size');
       
-      // Show SEO text and install button when monitoring stops
+      // Show promo card and install button when monitoring stops
       const seoCopy = document.querySelector('.seo-mini-copy');
       if (seoCopy) {
         seoCopy.style.display = 'flex';
@@ -6028,165 +6164,6 @@ Tip: Shortcuts work even when the meter is running!
     });
 
     syncMeterView();
-  })();
-  </script>
-
-  <script>
-  (function () {
-    const promoGrid = document.getElementById("classboardPromoTools");
-
-    if (!promoGrid) return;
-
-    const cards = Array.from(promoGrid.querySelectorAll("a"));
-
-    if (cards.length !== 3) return;
-
-    const promoPanel = promoGrid.closest(".classboard-panel-promo");
-
-    if (!promoPanel) return;
-
-    const rotatingTools = [
-      [
-        {
-          tool: "picker",
-          label: "Pick students",
-          icon: "fa-bullseye",
-          tracking: "student_picker"
-        },
-        {
-          tool: "timer",
-          label: "Set timers",
-          icon: "fa-stopwatch",
-          tracking: "class_timer"
-        }
-      ],
-      [
-        {
-          tool: "groups",
-          label: "Make groups",
-          icon: "fa-users",
-          tracking: "group_generator"
-        },
-        {
-          tool: "notes",
-          label: "Sticky notes",
-          icon: "fa-note-sticky",
-          tracking: "sticky_notes"
-        }
-      ],
-      [
-        {
-          tool: "spinner",
-          label: "Spin wheel",
-          icon: "fa-circle-notch",
-          tracking: "spinning_wheel"
-        },
-        {
-          tool: "dice",
-          label: "Roll dice",
-          icon: "fa-dice",
-          tracking: "classroom_dice"
-        }
-      ],
-      [
-        {
-          tool: "whiteboard",
-          label: "Whiteboard",
-          icon: "fa-chalkboard",
-          tracking: "whiteboard"
-        },
-        {
-          tool: "routines",
-          label: "Class routines",
-          icon: "fa-list-check",
-          tracking: "class_routines"
-        }
-      ],
-      [
-        {
-          tool: "seating",
-          label: "Seating plan",
-          icon: "fa-chair",
-          tracking: "seating_plan"
-        },
-        {
-          tool: "vote",
-          label: "Class vote",
-          icon: "fa-chart-simple",
-          tracking: "class_vote"
-        }
-      ]
-    ];
-
-    let rotationIndex = 0;
-
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-    cards.forEach(card => {
-      card.style.height = "51px";
-      card.style.boxSizing = "border-box";
-      card.style.justifyContent = "center";
-      card.style.whiteSpace = "nowrap";
-      card.style.minWidth = "0";
-      card.style.fontSize = "clamp(9px, 1vw, 12px)";
-    });
-
-    function updatePromoCard(card, item) {
-      const url = new URL("https://dailyteachertools.com/classroom-board.html");
-
-      url.searchParams.set("tool", item.tool);
-      url.searchParams.set("utm_source", "noise_meter");
-      url.searchParams.set("utm_medium", "referral");
-      url.searchParams.set("utm_campaign", "teacher_tools");
-      url.searchParams.set("utm_content", item.tracking);
-
-      card.href = url.toString();
-
-      const icon = document.createElement("i");
-
-      icon.className = "fas " + item.icon;
-      icon.style.fontSize = "18px";
-      icon.style.color = "#87C232";
-      icon.setAttribute("aria-hidden", "true");
-
-      card.replaceChildren(
-        icon,
-        document.createTextNode(item.label)
-      );
-    }
-
-    updatePromoCard(cards[0], {
-      tool: "noise",
-      label: "Noise Meter",
-      icon: "fa-volume-up",
-      tracking: "noise_meter"
-    });
-
-    function renderPromoTools() {
-      const tools = rotatingTools[rotationIndex];
-
-      updatePromoCard(cards[1], tools[0]);
-      updatePromoCard(cards[2], tools[1]);
-    }
-
-    renderPromoTools();
-
-    window.setInterval(() => {
-      if (
-        document.hidden ||
-        promoPanel.matches(":hover") ||
-        promoPanel.contains(document.activeElement) ||
-        reducedMotion.matches ||
-        (typeof isMonitoring !== "undefined" && isMonitoring) ||
-        promoPanel.getClientRects().length === 0
-      ) {
-        return;
-      }
-
-      rotationIndex = (rotationIndex + 1) % rotatingTools.length;
-
-      renderPromoTools();
-    }, 6000);
   })();
   </script>
 
